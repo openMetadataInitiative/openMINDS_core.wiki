@@ -6,7 +6,7 @@ The schemas are the architectural building blocks of the Knowledge Graph (KG) da
 
 The openMINDS schemas can be used to describe the origin, context, content, and physical location of individual or entire sets of data files in a modular fashion. In general, each schema captures ...
 * ... the information context of the contained metadata (e.g, subject), 
-* ... the correspondingly required or optional metadata (e.g., for subject: species, biologigal sex, etc.), 
+* ... a set of required or optional metadata (e.g., for subject: species, biological sex, etc.), 
 * ... the expected value type of each metadata entry (e.g., reference to another schema, date, etc.), 
 * ... and in some cases even a drop-down list of possible values for a specific metadata entry.
 
