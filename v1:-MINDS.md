@@ -1,36 +1,23 @@
 ### @type: minds/core/dataset/v1.0.0
 * **name** [expects: text entry] 
-  * corresponds to KG Search *DATASET* card **title** 
 * **description** [expects: text entry]
-  * corresponds to KG Search *DATASET* card **abstract** 
 * **activities** [expects: minds/core/activity/v1.0.0]
 * **project** [expects: minds/core/project/v1.0.0]
-  * corresponds to KG Search *DATASET* card **project** (link to *PROJECT* card)
 * **modality** [expects: minds/core/modality/v1.0.0]
 * **containerURL** [expects: URL (to CSCS container)]
-  * corresponds to KG Search *DATASET* card **download button**
 * **contributors** [expects: minds/core/person/v1.0.0]
-  * corresponds to KG Search *DATASET* card **authors** (link to *PERSON* card)
 * **dataLink** [expects: ???]
 * **DOI** [expects: datacite/core/doi/v1.0.0]
-  * corresponds to KG Search *DATASET* card **DOI**
 * **embargoStatus** [expects: minds/core/embargostatus/v1.0.0]
-  * corresponds to KG Search *DATASET* card **files** accessibility
 * **formats** [expects: minds/core/format/v1.0.0]
 * **license** [expects: licenses/core/information/v1.0.0]
-  * corresponds to KG Search *DATASET* card **license** (link to license terms)
 * **owners** [expects: minds/core/person/v1.0.0]
-  * corresponds to KG Search *DATASET* card **custodians** (links to *PERSON* card)
 * **parcellationAtlas** [expects: minds/core/parcellationatlas/v1.0.0]
-  * corresponds to KG Search *DATASET* card **brain atlas** 
 * **parcellationRegion** [expects: minds/core/parcellationregion/v1.0.0]
-  * corresponds to KG Search *DATASET* card **brain region**  (can link to interactive atlas viewers)
 * **publications** [expects: minds/core/publication/v1.0.0]
-  * corresponds to KG Search *DATASET* card **related publications** 
 * **referenceSpace** [expects: minds/core/referencespace/v1.0.0]
 * **specimenGroups** [expects: minds/core/specimengroup/v1.0.0]
 * **file** [expects: cscs/core/file/v1.0.0]
-  * corresponds to KG Search *DATASET* card **files** 
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
 ### @type: minds/core/placomponent/v1.0.0
