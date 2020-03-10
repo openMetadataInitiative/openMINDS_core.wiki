@@ -23,7 +23,7 @@ Each openMINDS JSON-Schema is generally structured in the following way:
     },
     "@id": {
       "type": "string",
-      "pattern": "<<schema-version>>/<<schema-category>>/<<schema-label>>/v1.0.0/([\w-]+).json",
+      "pattern": "<<schema-version>>/<<schema-category>>/<<schema-label>>/v1.0.0/([A-Za-z0-9_-]+).json",
       "description": "Metadata node identifier."
 
     },
