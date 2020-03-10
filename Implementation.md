@@ -1,5 +1,5 @@
 ## Implementation
-We used [JSON-Schema](https://json-schema.org/) version 3.0.2 and [draft-07](http://json-schema.org/draft-07/schema) for implementing all versions of the openMINDS metadata schemas (v1: MINDS, v2: uniMINDS, v3: openMINDS). 
+We used [JSON-Schema](https://json-schema.org/) version 3.0.2 and [draft-07](http://json-schema.org/draft-07/schema) for implementing all versions of the openMINDS metadata schemas (v1: MINDS, v2: uniMINDS, v3: openMINDS). If you need more information on the used JSON-Schema syntax than what is stated below, please go to the official [JSON-Schema (draft-01) documentation](https://json-schema.org/understanding-json-schema/).
 
 Each openMINDS JSON-Schema is generally structured in the following way: 
 ```json
@@ -28,11 +28,6 @@ Each openMINDS JSON-Schema is generally structured in the following way:
     "<<property-label>>": {
       "type": "<<expected-entry-type>>",
       "description": "<<property-description>>"
-    },
-    "<<property-label>>": {
-      "type": "object",
-      "description": "<<property-description>>",
-      "$ref": "<<openMINDS_JSON-Schema_$id>>"
     }
   }
 }
@@ -44,8 +39,6 @@ Under `"properties"`, each metadata (property) is defined by its label and `"des
 The `"type"` criterion defines the expected data type of the value for an entry (`"string"`, `"number"`, `"object"`, `"array"`, `"boolean"`, `"null"`). The `"enum"` criterion defines a list of valid values for an entry. The `"const"` criterion defines the only valid value for an entry). The `"$ref"` criterion defines the expected entry to be of `"type": "object"` and the value of the entry to match the `"$id"` to another openMiNDS JSON-Schema.
 
 An entry of `"type": "string"` can be further defined by its `"format"` (`"date"`, `"email"`, `"uri"`, `"iri"`, etc.), or `"pattern"` ([Regular Expressions](https://json-schema.org/understanding-json-schema/reference/regular_expressions.html#regular-expressions)). 
-
-An entry of `"type": "array"` defines that multiple values are expected for this property. 
 
 If an entry of a property is defined by multiple criteria, one of the following validation rules might be defined as well:
 * `"allOf"` : entry must be valid against all defined criteria
