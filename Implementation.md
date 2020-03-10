@@ -1,4 +1,3 @@
-## Implementation
 We used [JSON-Schema](https://json-schema.org/) version 3.0.2 and [draft-07](http://json-schema.org/draft-07/schema) for implementing all versions of the openMINDS metadata schemas (v1: MINDS, v2: uniMINDS, v3: openMINDS). If you need more information on the used JSON-Schema syntax than what is stated below, please go to the official [JSON-Schema (draft-01) documentation](https://json-schema.org/understanding-json-schema/).
 
 Each openMINDS JSON-Schema is generally structured in the following way: 
