@@ -8,7 +8,6 @@ Each openMINDS JSON-Schema is generally structured in the following way:
   "$id": "https://schema.hbp.eu/<<schema-version>>/<<schema-category>>/<<schema-label>>.schema.json",
   "title": "<<schema-label>>",
   "description": "<<schema-description>>",
-  "@idPrefix": "<<schema-version>>/<<schema-category>>/<<schema-label>>/v1.0.0/",
   "type": "object",
   "additionalProperties": false,
   "required": [
