@@ -42,7 +42,7 @@ In addition, an entry of `"type": "string"` can be further defined by its `"form
 
 Moreover, the entry itself can be restricted to a value specified in `"enum"` (list of valid entries), or `"const"` (single valid entry). 
 
-Two properties (`"@type"` and `"@id"`) are required in each schema, because these are required keywords of the JSON-LD syntax specification. The `"@type"` property provides the node type (schema type) of the JSON-LD file and is restricted to a single valid entry defined in `"const"`. The `"@id"` property provides the node identifier of the JSON-LD file and is defined by the regular expression given in `"pattern"`. 
+Two properties (`"@type"` and `"@id"`) are required in each schema, because these are keywords needed for the JSON-LD syntax specification (see [Usage](https://github.com/HumanBrainProject/openMINDS/wiki/Implementation-&-Usage#usage)). The `"@type"` property provides the node type (schema type) of the JSON-LD file and is restricted to a single valid entry defined in `"const"`. The `"@id"` property provides the node identifier of the JSON-LD file and is defined by the regular expression given in `"pattern"`. 
 
 The openMINDS JSON-Schemas can be used to generate and validate corresponding JSON-LD metadata files which, if correctly organized in a hierarchical collection, can be automatically digested into the Knowledge Graph (KG) database by the HBP curation team. How the structure of each JSON-LD openMINDS metadata file and a valid openMINDS metadata collection of such files look like is described under [Usage](https://github.com/HumanBrainProject/openMINDS/wiki/Implementation-&-Usage#usage).
 
