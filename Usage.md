@@ -19,3 +19,5 @@ In a valid openMINDS metadata collection, the generated JSON-LD metadata files s
 > ............**dataset/**  
 > ................**v1.0.0/**  
 > ....................**dataset-01.json**  
+
+Note that all JSON-LD files in an openMINDS metadata collection need to be conform with the correspondingly used openMINDS metadata schemas. Furthermore, each JSON-LD file should be linked to at least one other JSON-LD file in the same openMINDS metadata collection or an already integrated instance in the KG.
