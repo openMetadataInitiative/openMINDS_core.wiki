@@ -1,4 +1,7 @@
+## uniMINDS/CORE
+
 ### $id: https\://schema.hbp.eu/uniminds/core/modelinstance.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Modelinstance
 * **title** [expects: free text]
 * **description** [expects: free text]
 * **fundedBy** [expects: free text]
@@ -26,6 +29,7 @@
 * **oldRepresentation_MINDS** [expects: minds/core/dataset/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/ethicsapproval.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Ethicsapproval
 * **alias** [expects: free text]
 * **authority** [expects: uniminds/options/ethicsauthority/v1.0.0]
 * **country** [expects: uniminds/options/country/v1.0.0]
@@ -33,6 +37,7 @@
 * **oldRepresentation_MINDS** [expects: minds/ethics/approval/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/file.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/File
 * **alias** [expects: free text]
 * **URL** [expects: free text (URL)]
 * **content** [expects: free text]
@@ -48,6 +53,7 @@
 * **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/filebundle.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Filebundle
 * **alias** [expects: free text]
 * **content** [expects: free text]
 * **usageNotes** [expects: free text]
@@ -67,11 +73,13 @@
 * **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/fundinginformation.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Fundinginformation
 * **funderName** [expects: free text]
 * **alias** [expects: free text]
 * **grantId** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/hbpcomponent.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Hbpcomponent
 * **componentID** [expects: free text]
 * **alias** [expects: free text]
 * **associatedTaskID** [expects: free text]
@@ -79,6 +87,7 @@
 * **phase** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/method.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Method
 * **alias** [expects: free text]
 * **fullName** [expects: free text]
 * **description** [expects: free text]
@@ -94,6 +103,7 @@
 * **oldRepresentation_MINDS** [expects: minds/ethics/approval/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/modelinstance.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Modelinstance
 * **title** [expects: free text]
 * **description** [expects: free text]
 * **custodian** [expects: uniminds/core/person/v1.0.0]
@@ -117,6 +127,7 @@
 * **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/person.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Person
 * **name** [expects: free text]
 * **ORCID** [expects: free text (ORCID)]
 * **firstName** [expects: free text]
@@ -125,11 +136,13 @@
 * **oldRepresentation_MINDS** [expects: minds/core/person/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/project.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Project
 * **title** [expects: free text]
 * **description** [expects: free text]
 * **coordinator** [expects: uniminds/core/person/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/publication.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Publication
 * **alias** [expects: free text]
 * **URL** [expects: free text (URL)]
 * **ID** [expects: uniminds/options/publicationid/v1.0.0]
@@ -141,12 +154,14 @@
 * **oldRepresentation_MINDS** [expects: minds/core/publication/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/studytarget.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Studytarget
 * **alias** [expects: free text]
 * **fullName** [expects: free text]
 * **type** [expects: uniminds/options/studytargettype/v1.0.0]
 * **sourceOfName** [expects: uniminds/options/studytargetsource/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/subject.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Subject
 * **alias** [expects: free text]
 * **species** [expects: uniminds/options/species/v1.0.0]
 * **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
@@ -168,6 +183,7 @@
 * **oldRepresentation_MINDS** [expects: minds/experiment/subject/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/subjectgroup.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Subjectgroup
 * **alias** [expects: free text]
 * **description** [expects: free text]
 * **species** [expects: uniminds/options/species/v1.0.0]
@@ -190,6 +206,7 @@
 * **oldRepresentation_MINDS** [expects: minds/core/specimengroup/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/core/tissuesample.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Tissuesample
 * **alias** [expects: free text]
 * **subject** [expects: uniminds/core/subject/v1.0.0]
 * **subjectgroup** [expects: uniminds/core/subjectgroup/v1.0.0]
@@ -203,103 +220,133 @@
 * **oldRepresentation_MINDS** [expects: minds/experiment/sample/v1.0.0]
 
 ***
+## uniMINDS/OPTIONS
 
 ### $id: https\://schema.hbp.eu/uniminds/options/abstractionlevel.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Abstractionlevel
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/agecategory.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Agecategory
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/agecategory/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/brainstructure.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Brainstructure
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/cellulartarget.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Cellulartarget
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/country.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Country
+* **alias** [expects: free text]
+
+### $id: https\://schema.hbp.eu/uniminds/options/disability.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Disability
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/doi.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Doi
 * **DOI** [expects: free text (DOI)]
 * **citationText** [expects: free text]
 * **oldRepresentation_MINDS** [expects: datacite/core/doi/v1.0.0]
 
-### $id: https\://schema.hbp.eu/uniminds/options/disability.schema.json
-* **alias** [expects: free text]
-
 ### $id: https\://schema.hbp.eu/uniminds/options/embargostatus.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Embargostatus
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/embargostatus/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/ethicsauthority.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Ethicsauthority
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/ethics/authority/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/experimentalpreparation.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Experimentalpreparation
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/preparation/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/filebundlegroup.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Filebundlegroup
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/genotype.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Genotype
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/handedness.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Handedness
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/license.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/License
 * **alias** [expects: free text]
 * **fullName** [expects: free text]
 * **URL** [expects: free text (URL) ???]
 * **oldRepresentation_MINDS** [expects: free text ???]
 
-### $id: https\://schema.hbp.eu/uniminds/options/mimetype.schema.json
+### $id: https\://schema.hbp.eu/uniminds/options/methodcategory.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Methodcategory
 * **alias** [expects: free text]
 
-### $id: https\://schema.hbp.eu/uniminds/options/methodcategory.schema.json
+### $id: https\://schema.hbp.eu/uniminds/options/mimetype.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Mimetype
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/modelformat.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Modelformat
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/modelscope.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Modelscope
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/organ.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Organ
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/organization.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Organization
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/pathology.schema.json
-* **alias** [expects: free text]
-
-### $id: https\://schema.hbp.eu/uniminds/options/publicationidtype.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Pathology
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/publicationid.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Publicationid
 * **alias** [expects: free text]
 * **type** [expects: uniminds/options/publicationidtype/v1.0.0]
 
+### $id: https\://schema.hbp.eu/uniminds/options/publicationidtype.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Publicationidtype
+* **alias** [expects: free text]
+
 ### $id: https\://schema.hbp.eu/uniminds/options/sex.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Sex
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/sex/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/species.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Species
 * **alias** [expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/species/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/strain.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Strain
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/studytargetsource.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Studytargetsource
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/studytargettype.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Studytargettype
 * **alias** [expects: free text]
 
 ### $id: https\://schema.hbp.eu/uniminds/options/tissuesamplepiece.schema.json
+* **@type**: https\://schema.hbp.eu/uniminds/Tissuesamplepiece
 * **alias** [expects: free text]
 
