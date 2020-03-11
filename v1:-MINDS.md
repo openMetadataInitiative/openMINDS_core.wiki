@@ -1,7 +1,7 @@
 ## MINDS/CORE 
 
-### $id: https://schema.hbp.eu/minds/core/activity.schema.json
-* **@type**: https://schema.hbp/minds/Activity
+### $id: https\://schema.hbp.eu/minds/core/activity.schema.json
+* **@type**: https\://schema.hbp/minds/Activity
 * **name** [expects: free text]
 * **description** [expects: free text]
 * **approval** [expects: minds/ethics/approval/v1.0.0]
@@ -10,12 +10,12 @@
 * **preparation** [expects: minds/core/preparation/v1.0.0]
 * **protocol** [expects: minds/experiment/protocol/v1.0.0]
 
-### $id: https://schema.hbp.eu/minds/core/agecategory.schema.json
-* **@type**: https://schema.hbp/minds/Agecategory
+### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
+* **@type**: https\://schema.hbp/minds/Agecategory
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/dataset.schema.json
-* **@type**: https://schema.hbp/minds/Dataset
+### $id: https\://schema.hbp.eu/minds/core/dataset.schema.json
+* **@type**: https\://schema.hbp/minds/Dataset
 * **name** [expects: free text] 
 * **description** [expects: free text]
 * **activities** [expects: minds/core/activity/v1.0.0]
@@ -37,92 +37,92 @@
 * **file** [expects: cscs/core/file/v1.0.0]
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
-### $id: https://schema.hbp.eu/minds/core/embargostatus.schema.json
-* **@type**: https://schema.hbp/minds/Embargostatus
+### $id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json
+* **@type**: https\://schema.hbp/minds/Embargostatus
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/format.schema.json
-* **@type**: https://schema.hbp/minds/Format
+### $id: https\://schema.hbp.eu/minds/core/format.schema.json
+* **@type**: https\://schema.hbp/minds/Format
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/licensetype.schema.json
-* **@type**: https://schema.hbp/minds/Licensetype
+### $id: https\://schema.hbp.eu/minds/core/licensetype.schema.json
+* **@type**: https\://schema.hbp/minds/Licensetype
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/method.schema.json
-* **@type**: https://schema.hbp/minds/Method
+### $id: https\://schema.hbp.eu/minds/core/method.schema.json
+* **@type**: https\://schema.hbp/minds/Method
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/modality.schema.json
-* **@type**: https://schema.hbp/minds/Modality
+### $id: https\://schema.hbp.eu/minds/core/modality.schema.json
+* **@type**: https\://schema.hbp/minds/Modality
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/person.schema.json
-* **@type**: https://schema.hbp/minds/Person
+### $id: https\://schema.hbp.eu/minds/core/person.schema.json
+* **@type**: https\://schema.hbp/minds/Person
 * **name** [expects: free text]
 * **shortName** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/placomponent.schema.json
-* **@type**: https://schema.hbp/minds/Placomponent
+### $id: https\://schema.hbp.eu/minds/core/placomponent.schema.json
+* **@type**: https\://schema.hbp/minds/Placomponent
 * **name** [expects: free text]
 * **description** [expects: free text]
 * **file** [expects: ???]
 
-### $id: https://schema.hbp.eu/minds/core/preparation.schema.json
-* **@type**: https://schema.hbp/minds/Preparation
+### $id: https\://schema.hbp.eu/minds/core/preparation.schema.json
+* **@type**: https\://schema.hbp/minds/Preparation
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/publication.schema.json
-* **@type**: https://schema.hbp/minds/Publication
+### $id: https\://schema.hbp.eu/minds/core/publication.schema.json
+* **@type**: https\://schema.hbp/minds/Publication
 * **name** [expects: free text]
 * **DOI** [expects: text entry (doi) ???]
 * **authors** [expects: minds/core/person/v1.0.0]
 * **cite** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/referencespace.schema.json
-* **@type**: https://schema.hbp/minds/Referencespace
+### $id: https\://schema.hbp.eu/minds/core/referencespace.schema.json
+* **@type**: https\://schema.hbp/minds/Referencespace
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/sex.schema.json
-* **@type**: https://schema.hbp/minds/Sex
+### $id: https\://schema.hbp.eu/minds/core/sex.schema.json
+* **@type**: https\://schema.hbp/minds/Sex
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/softwareagent.schema.json
-* **@type**: https://schema.hbp/minds/Softwareagent
+### $id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json
+* **@type**: https\://schema.hbp/minds/Softwareagent
 * **name** [expects: free text]
 * **description** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/core/species.schema.json
-* **@type**: https://schema.hbp/minds/Species
+### $id: https\://schema.hbp.eu/minds/core/species.schema.json
+* **@type**: https\://schema.hbp/minds/Species
 * **name** [expects: free text]
 * **ontologicalTerm** [expects: ontologies/core/organism/v1.0.0]
 
-### $id: https://schema.hbp.eu/minds/core/specimengroup.schema.json
-* **@type**: https://schema.hbp/minds/Specimengroup
+### $id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json
+* **@type**: https\://schema.hbp/minds/Specimengroup
 * **name** [expects: free text]
 * **subjects** [expects: minds/experiment/subject/v1.0.0]
 
 ***
 ## MINDS/EXPERIMENT 
 
-### $id: https://schema.hbp.eu/minds/experiment/method.schema.json
-* **@type**: https://schema.hbp/minds/Method
+### $id: https\://schema.hbp.eu/minds/experiment/method.schema.json
+* **@type**: https\://schema.hbp/minds/Method
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/experiment/protocol.schema.json
-* **@type**: https://schema.hbp/minds/Protocol
+### $id: https\://schema.hbp.eu/minds/experiment/protocol.schema.json
+* **@type**: https\://schema.hbp/minds/Protocol
 * **name** [expects: free text]
 
-### $id: https://schema.hbp.eu/minds/experiment/sample.schema.json
-* **@type**: https://schema.hbp/minds/Sample
+### $id: https\://schema.hbp.eu/minds/experiment/sample.schema.json
+* **@type**: https\://schema.hbp/minds/Sample
 * **name** [expects: free text]
 * **methods** [expects: minds/experiment/method/v1.0.0]
 * **parcellationAtlas** [expects: minds/core/parcellationatlas/v1.0.0]
 * **parcellationRegion** [expects: minds/core/parcellationregion/v1.0.0]
 * **file** [expects: cscs/core/file/v1.0.0]
 
-### $id: https://schema.hbp.eu/minds/experiment/subject.schema.json
-* **@type**: https://schema.hbp/minds/Subject
+### $id: https\://schema.hbp.eu/minds/experiment/subject.schema.json
+* **@type**: https\://schema.hbp/minds/Subject
 * **name** [expects: free text]
 * **age** [expects: free text (number unit)]
 * **ageCategory** [expects: minds/core/agecategory/v1.0.0]
@@ -136,27 +136,27 @@
 ***
 ## MINDS/ETHICS
 
-### $id: https://schema.hbp.eu/minds/ethics/approval.schema.json
-* **@type**: https://schema.hbp/minds/Approval
+### $id: https\://schema.hbp.eu/minds/ethics/approval.schema.json
+* **@type**: https\://schema.hbp/minds/Approval
 * **name** [expects: free text]
 * **generatedBy** [expects: minds/ethics/authority/v1.0.0]
 
-### $id: https://schema.hbp.eu/minds/ethics/authority.schema.json
-* **@type**: https://schema.hbp/minds/Authority
+### $id: https\://schema.hbp.eu/minds/ethics/authority.schema.json
+* **@type**: https\://schema.hbp/minds/Authority
 * **name** [expects: text entry]
 
 ***
 ## MINDS/PROV
 
-### $id: https://schema.hbp.eu/minds/prov/role.schema.json
-* **@type**: https://schema.hbp/minds/Role
+### $id: https\://schema.hbp.eu/minds/prov/role.schema.json
+* **@type**: https\://schema.hbp/minds/Role
 * **name** [expects: free text]
 
 ***
 ## BRAINVIEWER
 
-### $id: https://schema.hbp.eu/brainviewer/viewer/link.schema.json
-* **@type**: https://schema.hbp.eu/brainviewer/Link
+### $id: https\://schema.hbp.eu/brainviewer/viewer/link.schema.json
+* **@type**: https\://schema.hbp.eu/brainviewer/Link
 * **link** [expects: free text (URL)]
 * **alias** [expects: free text]
 * **referenceToSample** [expects: minds/experiment/sample/v1.0.0]
@@ -165,8 +165,8 @@
 ***
 ## HBPPREVIEW
 
-### $id: https://schema.hbp.eu/hbppreview/core/filepreview.schema.json
-* **@type**: https://schema.hbp.eu/hbppreview/Filepreview
+### $id: https\://schema.hbp.eu/hbppreview/core/filepreview.schema.json
+* **@type**: https\://schema.hbp.eu/hbppreview/Filepreview
 * **previewURL** [expects: free text (URL)]
 * **isPreviewAnimated** [expects: boolean]
 * **staticImageUrl** [expects: free text (URL)]
@@ -176,14 +176,14 @@
 ***
 ## NEUROGLANCER
 
-### $id: https://schema.hbp.eu/neuroglancer/seeg/coordinate.schema.json
-* **@type**: https://schema.hbp.eu/neuroglancer/Coordinate
+### $id: https\://schema.hbp.eu/neuroglancer/seeg/coordinate.schema.json
+* **@type**: https\://schema.hbp.eu/neuroglancer/Coordinate
 * **name** [expects: free text]
 * **referenceSpace** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
 
-### $id: https://schema.hbp.eu/neuroglancer/viewer/neuroglancer.schema.json
-* **@type**: https://schema.hbp.eu/neuroglancer/Neuroglancer
+### $id: https\://schema.hbp.eu/neuroglancer/viewer/neuroglancer.schema.json
+* **@type**: https\://schema.hbp.eu/neuroglancer/Neuroglancer
 * **alias** [expects: free text]
 * **postfix** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
