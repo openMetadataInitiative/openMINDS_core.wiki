@@ -1,7 +1,7 @@
 **MINDS/CORE**  
-[$id: https://schema.hbp.eu/minds/core/activity.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreactivityschemajson)
-[$id: https\://schema.hbp.eu/minds/core/agecategory.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreagecategoryschemajson)
-[$id: https\://schema.hbp.eu/minds/core/dataset.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoredatasetschemajson)
+[$id: https://schema.hbp.eu/minds/core/activity.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreactivityschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/agecategory.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreagecategoryschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/dataset.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoredatasetschemajson)  
 $id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json  
 $id: https\://schema.hbp.eu/minds/core/format.schema.json  
 $id: https\://schema.hbp.eu/minds/core/licensetype.schema.json  
