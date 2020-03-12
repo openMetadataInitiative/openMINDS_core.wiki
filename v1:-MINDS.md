@@ -10,12 +10,12 @@ $id: https\://schema.hbp.eu/minds/core/modality.schema.json
 $id: https\://schema.hbp.eu/minds/core/person.schema.json  
 $id: https\://schema.hbp.eu/minds/core/placomponent.schema.json  
 $id: https\://schema.hbp.eu/minds/core/preparation.schema.json  
-$id: https\://schema.hbp.eu/minds/core/publication.schema.json
-$id: https://schema.hbp.eu/minds/core/referencespace.schema.json  
-$id: https://schema.hbp.eu/minds/core/sex.schema.json  
-$id: https://schema.hbp.eu/minds/core/softwareagent.schema.json  
-$id: https://schema.hbp.eu/minds/core/species.schema.json  
-$id: https://schema.hbp.eu/minds/core/specimengroup.schema.json  
+$id: https\://schema.hbp.eu/minds/core/publication.schema.json  
+$id: https\://schema.hbp.eu/minds/core/referencespace.schema.json  
+$id: https\://schema.hbp.eu/minds/core/sex.schema.json  
+$id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json  
+$id: https\://schema.hbp.eu/minds/core/species.schema.json  
+$id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json  
 
 ## MINDS/CORE 
 
