@@ -1,3 +1,22 @@
+**MINDS/CORE**  
+[$id: https://schema.hbp.eu/minds/core/activity.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreactivityschemajson)
+[$id: https\://schema.hbp.eu/minds/core/agecategory.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreagecategoryschemajson)
+[$id: https\://schema.hbp.eu/minds/core/dataset.schema.json  ](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoredatasetschemajson)
+$id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json  
+$id: https\://schema.hbp.eu/minds/core/format.schema.json  
+$id: https\://schema.hbp.eu/minds/core/licensetype.schema.json  
+$id: https\://schema.hbp.eu/minds/core/method.schema.json  
+$id: https\://schema.hbp.eu/minds/core/modality.schema.json  
+$id: https\://schema.hbp.eu/minds/core/person.schema.json  
+$id: https\://schema.hbp.eu/minds/core/placomponent.schema.json  
+$id: https\://schema.hbp.eu/minds/core/preparation.schema.json  
+$id: https\://schema.hbp.eu/minds/core/publication.schema.json
+$id: https://schema.hbp.eu/minds/core/referencespace.schema.json  
+$id: https://schema.hbp.eu/minds/core/sex.schema.json  
+$id: https://schema.hbp.eu/minds/core/softwareagent.schema.json  
+$id: https://schema.hbp.eu/minds/core/species.schema.json  
+$id: https://schema.hbp.eu/minds/core/specimengroup.schema.json  
+
 ## MINDS/CORE 
 
 ### $id: https\://schema.hbp.eu/minds/core/activity.schema.json
