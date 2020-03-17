@@ -16,6 +16,26 @@
 [$id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoresoftwareagentschemajson)  
 [$id: https\://schema.hbp.eu/minds/core/species.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorespeciesschemajson)  
 [$id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorespecimengroupschemajson)  
+**MINDS/EXPERIMENT**  
+[$id: https\://schema.hbp.eu/minds/experiment/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentmethodschemajson)  
+[$id: https\://schema.hbp.eu/minds/experiment/protocol.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentprotocolschemajson)  
+[$id: https\://schema.hbp.eu/minds/experiment/sample.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentsampleschemajson)  
+[$id: https\://schema.hbp.eu/minds/experiment/subject.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentsubjectschemajson)  
+**MINDS/ETHICS**  
+[$id: https\://schema.hbp.eu/minds/ethics/approval.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsethicsapprovalschemajson)  
+[$id: https\://schema.hbp.eu/minds/ethics/authority.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsethicsauthorityschemajson)  
+**MINDS/PROV**  
+[$id: https\://schema.hbp.eu/minds/prov/role.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsprovroleschemajson)  
+**BRAINVIEWER**  
+[$id: https\://schema.hbp.eu/brainviewer/viewer/link.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeubrainviewerviewerlinkschemajson)  
+**HBPPREVIEW**  
+[$id: https\://schema.hbp.eu/hbppreview/core/filepreview.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeuhbppreviewcorefilepreviewschemajson)  
+**NEUROGLANCER**  
+[$id: https\://schema.hbp.eu/neuroglancer/seeg/coordinate.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeuneuroglancerseegcoordinateschemajson)  
+[$id: https\://schema.hbp.eu/neuroglancer/viewer/neuroglancer.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeuneuroglancerviewerneuroglancerschemajson)  
+
+***
+
 
 ## MINDS/CORE 
 
@@ -206,3 +226,4 @@
 * **alias** [expects: free text]
 * **postfix** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
+***
