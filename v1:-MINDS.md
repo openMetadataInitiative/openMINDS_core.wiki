@@ -5,17 +5,17 @@
 [$id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreembargostatusschemajson)  
 [$id: https\://schema.hbp.eu/minds/core/format.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreformatschemajson)  
 [$id: https\://schema.hbp.eu/minds/core/licensetype.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorelicensetypeschemajson)  
-$id: https\://schema.hbp.eu/minds/core/method.schema.json  
-$id: https\://schema.hbp.eu/minds/core/modality.schema.json  
-$id: https\://schema.hbp.eu/minds/core/person.schema.json  
-$id: https\://schema.hbp.eu/minds/core/placomponent.schema.json  
-$id: https\://schema.hbp.eu/minds/core/preparation.schema.json  
-$id: https\://schema.hbp.eu/minds/core/publication.schema.json  
-$id: https\://schema.hbp.eu/minds/core/referencespace.schema.json  
-$id: https\://schema.hbp.eu/minds/core/sex.schema.json  
-$id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json  
-$id: https\://schema.hbp.eu/minds/core/species.schema.json  
-$id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json  
+[$id: https\://schema.hbp.eu/minds/core/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoremethodschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/modality.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoremodalityschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/person.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorepersonschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/placomponent.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreplacomponentschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/preparation.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorepreparationschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/publication.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorepublicationschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/referencespace.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorereferencespaceschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/sex.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoresexschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoresoftwareagentschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/species.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorespeciesschemajson)  
+[$id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscorespecimengroupschemajson)  
 
 ## MINDS/CORE 
 
