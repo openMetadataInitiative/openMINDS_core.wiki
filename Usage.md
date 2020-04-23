@@ -40,6 +40,7 @@ Here a list with relevant `"@id"` of commonly used metadata schemas in the KG:
 | `"Restricted access"` | `"minds/core/embargostatus/v1.0.0/3054f80d-96a8-4dce-9b92-55c68a8b5efd"` |
 | `"Under review"`      | `"minds/core/embargostatus/v1.0.0/1d726b76-b176-47ed-96f0-b4f2e17d5f19"` |
 
+
 #### Registered JSON LDs with `@type: https\://schema.hbp/minds/Agecategory`
 | **Name**              | "@id"                                                                    |
 | :-------------------- | :----------------------------------------------------------------------- |
