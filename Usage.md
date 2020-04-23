@@ -33,8 +33,8 @@ In order to avoid duplication of already existing metadata structures in the KG 
 Here a list with relevant `"@id"` of commonly used metadata schemas in the KG:
 
 #### Registered JSON LDs with `@type: https\://schema.hbp/minds/Embargostatus`
-| **Name**              | "@id"                                                                    |
-| :-------------------- | :----------------------------------------------------------------------- |
+| Name                  | @id                                                                      |
+| :---                  | :---                                                                     |
 | `"Embargoed"`         | `"minds/core/embargostatus/v1.0.0/376c1a63-a8a3-43a2-be73-cf073b5a2b51"` |
 | `"Free"`              | `"minds/core/embargostatus/v1.0.0/222b535c-2e8f-4892-acf4-39006c5219b9"` |
 | `"Restricted access"` | `"minds/core/embargostatus/v1.0.0/3054f80d-96a8-4dce-9b92-55c68a8b5efd"` |
@@ -42,8 +42,8 @@ Here a list with relevant `"@id"` of commonly used metadata schemas in the KG:
 
 
 #### Registered JSON LDs with `@type: https\://schema.hbp/minds/Agecategory`
-| **Name**              | "@id"                                                                    |
-| :-------------------- | :----------------------------------------------------------------------- |
+| Name                  |  @id                                                                     |
+| :---                  | :---                                                                     |
 | `"Neonate"`           | `"minds/core/agecategory/v1.0.0/899d0b44-cc0e-49f2-b290-9610c1a5c510"`   |
 | `"Embryonic"`         | `"minds/core/agecategory/v1.0.0/a790987b-a0a7-4b40-81e5-205d851efb6e"`   |
 | `"Infant"`            | `"minds/core/agecategory/v1.0.0/01d79bd4-c079-4ca6-81f1-0a8914654244"`   |
