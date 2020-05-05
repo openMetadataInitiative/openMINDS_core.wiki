@@ -52,7 +52,10 @@
 
 ### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
 * **@type**: https\://schema.hbp/minds/Agecategory
-* **name** [expects: free text]
+* **@id** [required; expects: "minds/core/agecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]  
+
+Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsagecategory).
 
 ### $id: https\://schema.hbp.eu/minds/core/dataset.schema.json
 * **@type** [required; expects: "https\://schema.hbp/minds/Dataset"]
