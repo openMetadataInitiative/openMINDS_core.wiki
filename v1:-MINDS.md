@@ -40,14 +40,15 @@
 ## MINDS/CORE 
 
 ### $id: https\://schema.hbp.eu/minds/core/activity.schema.json
-* **@type**: https\://schema.hbp/minds/Activity
-* **name** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp/minds/Activity"]
+* **@id** [required; expects: "minds/core/activity/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **methods** [required; expects: minds/experiment/method/v1.0.0]
 * **description** [expects: free text]
-* **approval** [expects: minds/ethics/approval/v1.0.0]
-* **authority** [expects: minds/ethics/authority/v1.0.0]
-* **methods** [expects: minds/experiment/method/v1.0.0]
 * **preparation** [expects: minds/core/preparation/v1.0.0]
 * **protocol** [expects: minds/experiment/protocol/v1.0.0]
+* **approval** [expects: minds/ethics/approval/v1.0.0]
+* **authority** [expects: minds/ethics/authority/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
 * **@type**: https\://schema.hbp/minds/Agecategory
