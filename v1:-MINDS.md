@@ -51,7 +51,7 @@
 * **authority** [expects: minds/ethics/authority/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
-* **@type**: https\://schema.hbp/minds/Agecategory
+* **@type** [required; expects: "https\://schema.hbp/minds/Agecategory"]
 * **@id** [required; expects: "minds/core/agecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]  
 
