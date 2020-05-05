@@ -82,8 +82,11 @@ Available JSON LDs that were already registered in the KG can be found [here](ht
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json
-* **@type**: https\://schema.hbp/minds/Embargostatus
+* **@type** [required; expects: "https\://schema.hbp/minds/Embargostatus"]
+* **@id** [required; expects: "minds/core/embargostatus/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [expects: free text]
+
+Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsembargostatus).
 
 ### $id: https\://schema.hbp.eu/minds/core/format.schema.json
 * **@type**: https\://schema.hbp/minds/Format
