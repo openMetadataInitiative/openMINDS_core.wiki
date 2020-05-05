@@ -55,14 +55,15 @@
 
 ### $id: https\://schema.hbp.eu/minds/core/dataset.schema.json
 * **@type**: https\://schema.hbp/minds/Dataset
+* **@id**: [expects: "minds/core/dataset/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [expects: free text] 
 * **description** [expects: free text]
 * **activities** [expects: minds/core/activity/v1.0.0]
 * **project** [expects: minds/core/project/v1.0.0]
 * **modality** [expects: minds/core/modality/v1.0.0]
-* **containerURL** [expects: free text (URL to CSCS container) ???]
+* **containerURL** [expects: free text (URL to data on EBRAINS storage)]
 * **contributors** [expects: minds/core/person/v1.0.0]
-* **dataLink** [expects: free text ???]
+* **dataLink** [expects: free text (URL to data on storage outside of EBRAINS]
 * **DOI** [expects: datacite/core/doi/v1.0.0]
 * **embargoStatus** [expects: minds/core/embargostatus/v1.0.0]
 * **formats** [expects: minds/core/format/v1.0.0]
