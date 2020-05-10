@@ -98,7 +98,9 @@ Available JSON LDs that were already registered in the KG can be found [here](ht
 
 ### $id: https\://schema.hbp.eu/minds/core/method.schema.json
 * **@type**: https\://schema.hbp/minds/Method
-* **name** [expects: free text]
+* **name** [expects: free text]  
+
+DEPRECATED  
 
 ### $id: https\://schema.hbp.eu/minds/core/modality.schema.json
 * **@type**: https\://schema.hbp/minds/Modality
