@@ -1,3 +1,5 @@
+## OVERVIEW OF SCHEMAS
+
 **MINDS/CORE**  
 [activity.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreactivityschemajson)  
 [agecategory.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindscoreagecategoryschemajson)  
