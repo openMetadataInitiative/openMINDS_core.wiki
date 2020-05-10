@@ -52,12 +52,15 @@
 * **approval** [expects: minds/ethics/approval/v1.0.0]
 * **authority** [expects: minds/ethics/authority/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
 * **@type** [required; expects: "https\://schema.hbp/minds/Agecategory"]
 * **@id** [required; expects: "minds/core/agecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]  
 
-Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsagecategory).
+Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsagecategory).  
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/dataset.schema.json
 * **@type** [required; expects: "https\://schema.hbp/minds/Dataset"]
@@ -83,35 +86,47 @@ Available JSON LDs that were already registered in the KG can be found [here](ht
 * **referenceSpace** [expects: minds/core/referencespace/v1.0.0]
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json
 * **@type** [required; expects: "https\://schema.hbp/minds/Embargostatus"]
 * **@id** [required; expects: "minds/core/embargostatus/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [expects: free text]
 
-Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsembargostatus).
+Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsembargostatus).  
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/format.schema.json
 * **@type**: https\://schema.hbp/minds/Format
 * **name** [expects: free text]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/licensetype.schema.json
 * **@type**: https\://schema.hbp/minds/Licensetype
 * **name** [expects: free text]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/method.schema.json
 * **@type**: https\://schema.hbp/minds/Method
 * **name** [expects: free text]  
 
 This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experiment/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentmethodschemajson)  
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/modality.schema.json
 * **@type**: https\://schema.hbp/minds/Modality
 * **name** [expects: free text]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/person.schema.json
 * **@type**: https\://schema.hbp/minds/Person
 * **name** [expects: free text]
 * **shortName** [expects: free text]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/placomponent.schema.json
 * **@type**: https\://schema.hbp/minds/Placomponent
@@ -119,9 +134,13 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **description** [expects: free text]
 * **file** [expects: ???]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/preparation.schema.json
 * **@type**: https\://schema.hbp/minds/Preparation
 * **name** [expects: free text]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/publication.schema.json
 * **@type**: https\://schema.hbp/minds/Publication
@@ -130,28 +149,40 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **authors** [expects: minds/core/person/v1.0.0]
 * **cite** [expects: free text]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/referencespace.schema.json
 * **@type**: https\://schema.hbp/minds/Referencespace
 * **name** [expects: free text]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/sex.schema.json
 * **@type**: https\://schema.hbp/minds/Sex
-* **name** [expects: free text]
+* **name** [expects: free text]  
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/softwareagent.schema.json
 * **@type**: https\://schema.hbp/minds/Softwareagent
 * **name** [expects: free text]
-* **description** [expects: free text]
+* **description** [expects: free text]  
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/species.schema.json
 * **@type**: https\://schema.hbp/minds/Species
 * **name** [expects: free text]
 * **ontologicalTerm** [expects: ontologies/core/organism/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/core/specimengroup.schema.json
 * **@type**: https\://schema.hbp/minds/Specimengroup
 * **name** [expects: free text]
 * **subjects** [expects: minds/experiment/subject/v1.0.0]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ***
 ## MINDS/EXPERIMENT 
@@ -160,9 +191,13 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **@type**: https\://schema.hbp/minds/Method
 * **name** [expects: free text]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/experiment/protocol.schema.json
 * **@type**: https\://schema.hbp/minds/Protocol
 * **name** [expects: free text]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/experiment/sample.schema.json
 * **@type**: https\://schema.hbp/minds/Sample
@@ -171,6 +206,8 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **parcellationAtlas** [expects: minds/core/parcellationatlas/v1.0.0]
 * **parcellationRegion** [expects: minds/core/parcellationregion/v1.0.0]
 * **file** [expects: cscs/core/file/v1.0.0]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/experiment/subject.schema.json
 * **@type**: https\://schema.hbp/minds/Subject
@@ -184,6 +221,8 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **strain** [expects: free text]
 * **weight** [expects: free text (number unit)]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ***
 ## MINDS/ETHICS
 
@@ -192,9 +231,13 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **name** [expects: free text]
 * **generatedBy** [expects: minds/ethics/authority/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/minds/ethics/authority.schema.json
 * **@type**: https\://schema.hbp/minds/Authority
 * **name** [expects: text entry]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ***
 ## MINDS/PROV
@@ -202,6 +245,8 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 ### $id: https\://schema.hbp.eu/minds/prov/role.schema.json
 * **@type**: https\://schema.hbp/minds/Role
 * **name** [expects: free text]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ***
 ## BRAINVIEWER
@@ -212,6 +257,8 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **alias** [expects: free text]
 * **referenceToSample** [expects: minds/experiment/sample/v1.0.0]
 * **referenceToDataset** [expects: minds/core/dataset/v1.0.0]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ***
 ## HBPPREVIEW
@@ -224,6 +271,8 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **thumbnailImageUrl** [expects: free text (URL)]
 * **file** [expects: cscs/core/file/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ***
 ## NEUROGLANCER
 
@@ -233,9 +282,14 @@ This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experi
 * **referenceSpace** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ### $id: https\://schema.hbp.eu/neuroglancer/viewer/neuroglancer.schema.json
 * **@type**: https\://schema.hbp.eu/neuroglancer/Neuroglancer
 * **alias** [expects: free text]
 * **postfix** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
+
 ***
