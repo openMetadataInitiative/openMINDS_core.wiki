@@ -100,7 +100,7 @@ Available JSON LDs that were already registered in the KG can be found [here](ht
 * **@type**: https\://schema.hbp/minds/Method
 * **name** [expects: free text]  
 
-DEPRECATED  
+This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experiment/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentmethodschemajson)  
 
 ### $id: https\://schema.hbp.eu/minds/core/modality.schema.json
 * **@type**: https\://schema.hbp/minds/Modality
