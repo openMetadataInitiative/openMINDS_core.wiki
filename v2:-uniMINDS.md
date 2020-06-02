@@ -32,9 +32,21 @@
 |  | [studytargettype.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindsoptionsstadytargettypeschemajson)
 |  | [tissuesamplepiece.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindsoptionstissuesamplepieceschemajson)
 
-
 ***
+
 ## uniMINDS/CORE
+
+### $id: https\://schema.hbp.eu/uniminds/core/dataset.schema.json
+* **@type** [required; expects: "https\://schema.hbp/minds/Activity"]
+* **@id** [required; expects: "minds/core/activity/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **something** [required; expects: minds/experiment/method/v1.0.0]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
+
+
+
+
 
 ### $id: https\://schema.hbp.eu/uniminds/core/modelinstance.schema.json
 * **@type**: https\://schema.hbp.eu/uniminds/Modelinstance
