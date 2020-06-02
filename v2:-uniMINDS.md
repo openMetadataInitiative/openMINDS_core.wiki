@@ -72,7 +72,8 @@
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/ethicsapproval.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Ethicsapproval
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Ethicsapproval"]
+* **@id** [required; expects: "uniminds/core/ethicsapproval/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
 * **authority** [expects: uniminds/options/ethicsauthority/v1.0.0]
 * **country** [expects: uniminds/options/country/v1.0.0]
@@ -82,7 +83,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/file.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/File
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/File"]
+* **@id** [required; expects: "uniminds/core/file/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
 * **URL** [expects: free text (URL)]
 * **content** [expects: free text]
@@ -100,13 +102,14 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/filebundle.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Filebundle
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Filebundle"]
+* **@id** [required; expects: "uniminds/core/filebundle/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
 * **content** [expects: free text]
 * **usageNotes** [expects: free text]
 * **groupedBy** [expects: uniminds/options/filebundlegroup/v1.0.0]
 * **files** [expects: uniminds/core/file/v1.0.0]
-* **subfileBundles** [expects: uniminds/core/filebundle/v1.0.0]
+* **subFileBundles** [expects: uniminds/core/filebundle/v1.0.0]
 * **subjectGroup** [expects: uniminds/core/subjectgroup/v1.0.0]
 * **subject** [expects: uniminds/core/subject/v1.0.0]
 * **publication** [expects: uniminds/options/publicationid/v1.0.0]
@@ -122,7 +125,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/fundinginformation.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Fundinginformation
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Fundinginformation"]
+* **@id** [required; expects: "uniminds/core/fundinginformation/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **funderName** [expects: free text]
 * **alias** [expects: free text]
 * **grantId** [expects: free text]
@@ -130,7 +134,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/hbpcomponent.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Hbpcomponent
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Hbpcomponent"]
+* **@id** [required; expects: "uniminds/core/hbpcomponent/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **componentID** [expects: free text]
 * **alias** [expects: free text]
 * **associatedTaskID** [expects: free text]
@@ -140,7 +145,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/method.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Method
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Method"]
+* **@id** [required; expects: "uniminds/core/method/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
 * **fullName** [expects: free text]
 * **description** [expects: free text]
