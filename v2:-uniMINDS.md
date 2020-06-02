@@ -1,3 +1,12 @@
+## OVERVIEW OF SCHEMAS
+
+**uniMINDS/CORE** | **uniMINDS/OPTIONS**
+--- | ---
+[modelinstance.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindscoremodelinstanceschemajson) |
+**SOFTWARECATALOG** | **SOFTWARECATALOG OPTIONS**
+
+
+***
 ## uniMINDS/CORE
 
 ### $id: https\://schema.hbp.eu/uniminds/core/modelinstance.schema.json
