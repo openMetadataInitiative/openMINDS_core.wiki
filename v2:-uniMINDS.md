@@ -1,8 +1,8 @@
 ## OVERVIEW OF SCHEMAS
 
-**uniMINDS/CORE** | **uniMINDS/OPTIONS**
---- | ---
-[modelinstance.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindscoremodelinstanceschemajson) |
+**uniMINDS/CORE** | **uniMINDS/OPTIONS** | **SOFTWARECATALOG/SOFTWARE**
+--- | --- | ---
+[dataset.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindscoredatasetschemajson) | [abstractionlevel.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeuunimindsoptionsabstractionlevelschemajson) | [software.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeusoftwarecatalogsoftwaresoftwareschemajson) |
 **SOFTWARECATALOG** | **SOFTWARECATALOG OPTIONS**
 
 
