@@ -29,9 +29,9 @@
 * **@id** [required; expects: "minds/core/activity/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
 * **methods** [required; expects: minds/experiment/method/v1.0.0]
-* **description** [expects: free text]
 * **approval** [expects: minds/ethics/approval/v1.0.0]
 * **authority** [expects: minds/ethics/authority/v1.0.0]
+* **description** [expects: free text]
 * **preparation** [expects: minds/core/preparation/v1.0.0]
 * **protocol** [expects: minds/experiment/protocol/v1.0.0]
 
@@ -49,23 +49,23 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp/minds/Dataset"]
 * **@id** [required; expects: "minds/core/dataset/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text] 
-* **description** [required; expects: free text]
 * **activities** [required; expects: minds/core/activity/v1.0.0]
-* **owners** [required; expects: minds/core/person/v1.0.0]
 * **contributors** [required; expects: minds/core/person/v1.0.0]
-* **license** [required; expects: licenses/core/information/v1.0.0]
+* **description** [required; expects: free text]
 * **embargoStatus** [required; expects: minds/core/embargostatus/v1.0.0]
-* **specimenGroups** [expects: minds/core/specimengroup/v1.0.0]
-* **modality** [expects: minds/core/modality/v1.0.0]
-* **publications** [expects: minds/core/publication/v1.0.0]
+* **license** [required; expects: licenses/core/information/v1.0.0]
+* **owners** [required; expects: minds/core/person/v1.0.0]
 * **containerURL** [expects: free text (URL to data on EBRAINS storage)]
 * **dataLink** [expects: free text (URL to data on storage outside of EBRAINS]
+* **DOI** [expects: datacite/core/doi/v1.0.0]
 * **file** [expects: cscs/core/file/v1.0.0]
 * **formats** [expects: minds/core/format/v1.0.0]
-* **DOI** [expects: datacite/core/doi/v1.0.0]
+* **modality** [expects: minds/core/modality/v1.0.0]
 * **parcellationAtlas** [expects: minds/core/parcellationatlas/v1.0.0]
 * **parcellationRegion** [expects: minds/core/parcellationregion/v1.0.0]
+* **publications** [expects: minds/core/publication/v1.0.0]
 * **referenceSpace** [expects: minds/core/referencespace/v1.0.0]
+* **specimenGroups** [expects: minds/core/specimengroup/v1.0.0]
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
@@ -135,9 +135,9 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp/minds/Publication"]
 * **@id** [required; expects: "minds/core/publication/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
-* **DOI** [expects: text entry (doi) ???]
 * **authors** [expects: minds/core/person/v1.0.0]
 * **cite** [expects: free text]
+* **DOI** [expects: free text (doi)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
@@ -200,10 +200,10 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp/minds/Sample"]
 * **@id** [required; expects: "minds/experiment/sample/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
+* **file** [expects: cscs/core/file/v1.0.0]
 * **methods** [expects: minds/experiment/method/v1.0.0]
 * **parcellationAtlas** [expects: minds/core/parcellationatlas/v1.0.0]
 * **parcellationRegion** [expects: minds/core/parcellationregion/v1.0.0]
-* **file** [expects: cscs/core/file/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
@@ -211,12 +211,12 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp/minds/Subject"]
 * **@id** [required; expects: "minds/experiment/subject/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
-* **species** [required; expects: minds/core/species/v1.0.0]
 * **ageCategory** [required; expects: minds/core/agecategory/v1.0.0]
+* **species** [required; expects: minds/core/species/v1.0.0]
 * **age** [expects: free text (number unit)]
-* **sex** [expects: minds/core/sex/v1.0.0]
-* **samples** [expects: minds/experiment/sample/v1.0.0]
 * **genotype** [expects: free text]
+* **samples** [expects: minds/experiment/sample/v1.0.0]
+* **sex** [expects: minds/core/sex/v1.0.0]
 * **strain** [expects: free text]
 * **weight** [expects: free text (number unit)]
 
@@ -258,8 +258,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "brainviewer/viewer/link/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
 * **link** [expects: free text (URL)]
-* **referenceToSample** [expects: minds/experiment/sample/v1.0.0]
 * **referenceToDataset** [expects: minds/core/dataset/v1.0.0]
+* **referenceToSample** [expects: minds/experiment/sample/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
@@ -269,11 +269,11 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.hbp.eu/hbppreview/core/filepreview.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/hbppreview/Filepreview"]
 * **@id** [required; expects: "hbppreview/core/filepreview/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **previewURL** [expects: free text (URL)]
+* **file** [expects: cscs/core/file/v1.0.0]
 * **isPreviewAnimated** [expects: boolean]
+* **previewURL** [expects: free text (URL)]
 * **staticImageUrl** [expects: free text (URL)]
 * **thumbnailImageUrl** [expects: free text (URL)]
-* **file** [expects: cscs/core/file/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
@@ -284,8 +284,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp.eu/neuroglancer/Coordinate"]
 * **@id** [required; expects: "neuroglancer/seeg/coordinate/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [expects: free text]
-* **referenceSpace** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
+* **referenceSpace** [expects: free text ???]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
@@ -293,8 +293,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@type** [required; expects: "https\://schema.hbp.eu/neuroglancer/Neuroglancer"]
 * **@id** [required; expects: "neuroglancer/viewer/neuroglancer/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **alias** [expects: free text]
-* **postfix** [expects: free text ???]
 * **dataset** [expects: minds/core/dataset/v1.0.0]
+* **postfix** [expects: free text ???]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
