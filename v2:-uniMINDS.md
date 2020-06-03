@@ -526,28 +526,45 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.hbp.eu/softwarecatalog/software/software.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/softwarecatalog/Software"]
 * **@id** [required; expects: "softwarecatalog/software/software/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **name** [required; expects: free text]
+* **authors** [required; expects: neuralactivity/core/person/v0.1.0]
+* **description** [required; expects: free text]
+* **applicationCategory** [expects: softwarecatalog/options/applicationcategory/v1.0.0]
+* **citation** [expects: free text]
+* **createdAt** [expects: date (dd.mm.jjjj)]
+* **license** [expects: softwarecatalog/options/license/v1.0.0]
+* **operatingSystem** [expects: softwarecatalog/options/operatingsystem/v1.0.0]
+* **releaseNotes** [expects: free text]
+* **screenshots** [expects: free text (URL)]
+* **softwareRequirements** [expects: free text]
+* **summary** [expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/softwarecatalog/software/softwarefeature.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/softwarecatalog/Softwarefeature"]
 * **@id** [required; expects: "softwarecatalog/software/softwarefeature/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **name** [required; expects: free text]
+* **description** [expects: free text]
+* **definition** [expects: free text]
+* **category** [expects: softwarecatalog/software/softwarefeaturecategory/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/softwarecatalog/software/softwarefeaturecategory.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/softwarecatalog/Softwarefeaturecategory"]
 * **@id** [required; expects: "softwarecatalog/software/softwarefeaturecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **name** [expects: free text]
+* **description** [expects: free text]
+* **parentCategory** [expects: softwarecatalog/software/softwarefeaturecategory/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/softwarecatalog/software/softwareproject.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/softwarecatalog/Softwareproject"]
 * **@id** [required; expects: "softwarecatalog/software/softwareproject/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **name** [required; expects: free text]
+* **description** [expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
