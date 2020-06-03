@@ -639,15 +639,17 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 
 ### $id: https\://schema.hbp.eu/neuralactivity/core/organization.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/neuralactivity/Organization"]
-* **@id** [required; expects: "neuralactivity/core/organization/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **@id** [required; expects: "neuralactivity/core/organization/v0.1.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/neuralactivity/core/person.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/neuralactivity/Person"]
-* **@id** [required; expects: "neuralactivity/core/person/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **@id** [required; expects: "neuralactivity/core/person/v0.1.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **familyName** [required; expects: free text]
+* **givenName** [required; expects: free text]
+* **email** [expects: free text (email)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
