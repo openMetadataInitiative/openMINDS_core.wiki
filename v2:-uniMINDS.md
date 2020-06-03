@@ -228,77 +228,77 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.hbp.eu/uniminds/core/studytarget.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Studytarget"]
 * **@id** [required; expects: "uniminds/core/studytarget/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **alias** [required; expects: free text]
 * **fullName** [expects: free text]
-* **type** [expects: uniminds/options/studytargettype/v1.0.0]
 * **sourceOfName** [expects: uniminds/options/studytargetsource/v1.0.0]
+* **type** [expects: uniminds/options/studytargettype/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/subject.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Subject"]
 * **@id** [required; expects: "uniminds/core/subject/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
-* **species** [expects: uniminds/options/species/v1.0.0]
-* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
-* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
-* **sex** [expects: uniminds/options/sex/v1.0.0]
-* **ageCategory** [expects: uniminds/options/agecategory/v1.0.0]
+* **alias** [required; expects: free text]
+* **ageCategory** [required; expects: uniminds/options/agecategory/v1.0.0]
+* **species** [required; expects: uniminds/options/species/v1.0.0]
+* **age** [expects: free text (number unit)]
 * **ageRange_min** [expects: integer (without a unit) ???]
 * **ageRange_max** [expects: integer (without a unit) ???]
-* **age** [expects: free text (number unit)]
+* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
 * **disability_disease** [expects: uniminds/options/disability/v1.0.0]
-* **handedness** [expects: uniminds/options/handedness/v1.0.0]
-* **strain** [expects: uniminds/options/strain/v1.0.0]
 * **genotype** [expects: uniminds/options/genotype/v1.0.0]
-* **phenotype** [expects: free text]
+* **handedness** [expects: uniminds/options/handedness/v1.0.0]
 * **method_paradigm** [expects: uniminds/core/method/v1.0.0]
-* **publication** [expects: uniminds/core/publication/v1.0.0]
-* **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
 * **oldRepresentation_MINDS** [expects: minds/experiment/subject/v1.0.0]
+* **phenotype** [expects: free text]
+* **publication** [expects: uniminds/core/publication/v1.0.0]
+* **sex** [expects: uniminds/options/sex/v1.0.0]
+* **strain** [expects: uniminds/options/strain/v1.0.0]
+* **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
+* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/subjectgroup.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Subjectgroup"]
 * **@id** [required; expects: "uniminds/core/subjectgroup/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
-* **description** [expects: free text]
-* **species** [expects: uniminds/options/species/v1.0.0]
-* **subjects** [expects: uniminds/core/subject/v1.0.0]
-* **numberOfSubjects** [expects: integer]
-* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
-* **method_paradigm** [expects: uniminds/core/method/v1.0.0]
-* **ageCategory** [expects: uniminds/options/agecategory/v1.0.0]
+* **alias** [required; expects: free text]
+* **ageCategory** [required; expects: uniminds/options/agecategory/v1.0.0]
+* **species** [required; expects: uniminds/options/species/v1.0.0]
 * **ageRange_min** [expects: integer (without unit) ???]
 * **ageRange_max** [expects: integer (without unit) ???]
-* **sex** [expects: uniminds/options/sex/v1.0.0]
+* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
+* **description** [expects: free text]
 * **disability_disease** [expects: uniminds/options/disability/v1.0.0]
-* **handedness** [expects: uniminds/options/handedness/v1.0.0]
-* **strain** [expects: uniminds/options/strain/v1.0.0]
 * **genotype** [expects: uniminds/options/genotype/v1.0.0]
-* **phenotype** [expects: free text]
-* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
-* **publication** [expects: uniminds/core/publication/v1.0.0]
-* **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
+* **handedness** [expects: uniminds/options/handedness/v1.0.0]
+* **method_paradigm** [expects: uniminds/core/method/v1.0.0]
+* **numberOfSubjects** [expects: integer]
 * **oldRepresentation_MINDS** [expects: minds/core/specimengroup/v1.0.0]
+* **phenotype** [expects: free text]
+* **publication** [expects: uniminds/core/publication/v1.0.0]
+* **sex** [expects: uniminds/options/sex/v1.0.0]
+* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
+* **subjects** [expects: uniminds/core/subject/v1.0.0]
+* **strain** [expects: uniminds/options/strain/v1.0.0]
+* **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/core/tissuesample.schema.json
 * **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Tissuesample"]
 * **@id** [required; expects: "uniminds/core/tissuesample/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **alias** [expects: free text]
+* **alias** [required; expects: free text]
+* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
+* **method_paradigm** [expects: uniminds/core/method/v1.0.0]
+* **oldRepresentation_MINDS** [expects: minds/experiment/sample/v1.0.0]
+* **organOfOrigin** [expects: uniminds/options/organ/v1.0.0]
+* **pathology** [expects: uniminds/options/pathology/v1.0.0]
+* **pieceOfSample** [expects: uniminds/options/tissuesample/v1.0.0]
+* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
 * **subject** [expects: uniminds/core/subject/v1.0.0]
 * **subjectgroup** [expects: uniminds/core/subjectgroup/v1.0.0]
-* **pathology** [expects: uniminds/options/pathology/v1.0.0]
-* **organOfOrigin** [expects: uniminds/options/organ/v1.0.0]
-* **pieceOfSample** [expects: uniminds/options/tissuesample/v1.0.0]
-* **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
-* **sub_cellularTarget** [expects: uniminds/options/cellulartarget/v1.0.0]
-* **method_paradigm** [expects: uniminds/core/method/v1.0.0]
 * **studyTarget** [expects: uniminds/core/studytarget/v1.0.0]
-* **oldRepresentation_MINDS** [expects: minds/experiment/sample/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
@@ -306,188 +306,217 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ## uniMINDS/OPTIONS
 
 ### $id: https\://schema.hbp.eu/uniminds/options/abstractionlevel.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Abstractionlevel
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Abstractionlevel"]
+* **@id** [required; expects: "uniminds/options/abstractionlevel/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/agecategory.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Agecategory
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Agecategory"]
+* **@id** [required; expects: "uniminds/options/agecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/agecategory/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/brainstructure.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Brainstructure
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Brainstructure"]
+* **@id** [required; expects: "uniminds/options/brainstructure/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/cellulartarget.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Cellulartarget
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Cellulartarget"]
+* **@id** [required; expects: "uniminds/options/cellulartarget/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/country.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Country
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Country"]
+* **@id** [required; expects: "uniminds/options/country/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/doi.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Doi
-* **DOI** [expects: free text (DOI)]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Doi"]
+* **@id** [required; expects: "uniminds/options/doi/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **DOI** [required; expects: free text (DOI)]
 * **citationText** [expects: free text]
 * **oldRepresentation_MINDS** [expects: datacite/core/doi/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/disability.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Disability
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Disability"]
+* **@id** [required; expects: "uniminds/options/disability/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/embargostatus.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Embargostatus
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Embargostatus"]
+* **@id** [required; expects: "uniminds/options/embargostatus/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/embargostatus/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/ethicsauthority.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Ethicsauthority
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Ethicsauthority"]
+* **@id** [required; expects: "uniminds/options/ethicsauthority/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/ethics/authority/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/experimentalpreparation.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Experimentalpreparation
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Experimentalpreparation"]
+* **@id** [required; expects: "uniminds/options/experimentalpreparation/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/preparation/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
-### $id: https\://schema.hbp.eu/uniminds/options/filebundlegroup.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Filebundlegroup
-* **alias** [expects: free text]
+### $id: https\://schema.hbp.eu/uniminds/options/filebundlegroup.schema.json 
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Filebundlegroup"]
+* **@id** [required; expects: "uniminds/options/filebundlegroup/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/genotype.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Genotype
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Genotype"]
+* **@id** [required; expects: "uniminds/options/genotype/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/handedness.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Handedness
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Handedness"]
+* **@id** [required; expects: "uniminds/options/handedness/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/license.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/License
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/License"]
+* **@id** [required; expects: "uniminds/options/license/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **fullName** [expects: free text]
-* **URL** [expects: free text (URL) ???]
 * **oldRepresentation_MINDS** [expects: free text ???]
+* **URL** [expects: free text (URL) ???]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/mimetype.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Mimetype
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Mimetype"]
+* **@id** [required; expects: "uniminds/options/mimetype/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/methodcategory.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Methodcategory
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Methodcategory"]
+* **@id** [required; expects: "uniminds/options/methodcategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/modelformat.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Modelformat
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Modelformat"]
+* **@id** [required; expects: "uniminds/options/modelformat/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/modelscope.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Modelscope
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Modelscope"]
+* **@id** [required; expects: "uniminds/options/modelscope/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/organ.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Organ
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Organ"]
+* **@id** [required; expects: "uniminds/options/organ/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/organization.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Organization
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Organization"]
+* **@id** [required; expects: "uniminds/options/organization/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/pathology.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Pathology
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Pathology"]
+* **@id** [required; expects: "uniminds/options/pathology/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/publicationidtype.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Publicationidtype
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Publicationidtype"]
+* **@id** [required; expects: "uniminds/options/publicationtype/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/publicationid.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Publicationid
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Publicationid"]
+* **@id** [required; expects: "uniminds/options/publicationid/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **type** [expects: uniminds/options/publicationidtype/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/sex.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Sex
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Sex"]
+* **@id** [required; expects: "uniminds/options/sex/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/sex/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/species.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Species
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Species"]
+* **@id** [required; expects: "uniminds/options/species/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 * **oldRepresentation_MINDS** [expects: minds/core/species/v1.0.0]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/strain.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Strain
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Strain"]
+* **@id** [required; expects: "uniminds/options/strain/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/studytargetsource.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Studytargetsource
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Studytargetsource"]
+* **@id** [required; expects: "uniminds/options/studytargetsource/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
-### $id: https\://schema.hbp.eu/uniminds/options/studytargettype.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Studytargettype
-* **alias** [expects: free text]
+### $id: https\://schema.hbp.eu/uniminds/options/studytargettype.schema.json 
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Studytargettype"]
+* **@id** [required; expects: "uniminds/options/studytargettype/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/uniminds/options/tissuesamplepiece.schema.json
-* **@type**: https\://schema.hbp.eu/uniminds/Tissuesamplepiece
-* **alias** [expects: free text]
+* **@type** [required; expects: "https\://schema.hbp.eu/uniminds/Tissuesamplepiece"]
+* **@id** [required; expects: "uniminds/options/tissuesamplepiece/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **alias** [required; expects: free text]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#overview-of-schemas).
 
