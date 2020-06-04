@@ -28,7 +28,7 @@
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
 
-### `@type: https\://schema.hbp/minds/Licensetype`
+### `@type: https\://schema.hbp/license/Information`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
 
