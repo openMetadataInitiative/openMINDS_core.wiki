@@ -111,8 +111,9 @@ NOTE: the following documentation is not final but serves final adaptations and 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/anatomicalattribution
 * **@type** [required; expects: "https\://schema.hbp/openminds/Anatomicalattribution"]
 * **@id** [required; expects: "openminds/fileoptions/anatomicalattribution/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **location** [expects: free text]
-* **type** [required; expects: openminds/fileoptions/locationtype]
+* **source** [required; expects: ontology/term] (relatedOntologyTerm -> e.g., atlas)
+* **location** [expects: free text | ontology/term]
+* **type** [required; expects: ontology/term]
   * brain
   * brain part
   * brain region
@@ -124,14 +125,24 @@ NOTE: the following documentation is not final but serves final adaptations and 
   * central nervous system
   * peripheral nervous system
   * muscle
-* **relatedOntologicalTerm** [required; expects: ontology/term]
 * **laterality** [expects: openminds/fileoptions/laterality]
 * **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
 
-MOVE TO SANDS
-* **curatedLocation**
-* **curatedLocationType**
-
+MOVE TO SANDS (ideas)
+# defintion
+* **curatedLocation** [required; expects: ontology/term]
+* **curatedLocationType** (might be auto-filled)
+* **curatedLaterality** [expects: openminds/fileoptions/laterality]
+* **atlas**
+# mapping
+* **relatedOntologicalTerm** [required; expects: ontology/term]
+* **laterality**
+* **relationType** 
+  * exact match (identical)
+  * subset (part of)
+  * superset (includes)
+* **confidence** 
+  
 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/fileformat
 
