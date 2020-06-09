@@ -128,22 +128,6 @@ NOTE: the following documentation is not final but serves final adaptations and 
 * **laterality** [expects: openminds/fileoptions/laterality]
 * **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
 
-MOVE TO SANDS (ideas)
-# defintion
-* **curatedLocation** [required; expects: ontology/term]
-* **curatedLocationType** (might be auto-filled)
-* **curatedLaterality** [expects: openminds/fileoptions/laterality]
-* **atlas**
-# mapping
-* **relatedOntologicalTerm** [required; expects: ontology/term]
-* **laterality**
-* **relationType** 
-  * exact match (identical)
-  * subset (part of)
-  * superset (includes)
-* **confidence** 
-  
-
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/fileformat
 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/filerole
