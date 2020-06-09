@@ -35,6 +35,7 @@
 * **preparation** [expects: minds/core/preparation/v1.0.0]
 * **protocol** [expects: minds/experiment/protocol/v1.0.0]
 
+For more details have a look at the raw [activity.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/activity.schema.json).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/agecategory.schema.json
@@ -42,7 +43,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "minds/core/agecategory/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]  
 
-Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/KG-Metadata-Archive#type-httpsschemahbpmindsagecategory).  
+For more details have a look at the raw [agecategory.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/agecategory.schema.json).  
+Check out the already registered JSON LDs for [`https://schema.hbp/minds/Agecategory`](https://github.com/HumanBrainProject/openMINDS/wiki/KG-Metadata-Archive#type-httpsschemahbpmindsagecategory).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/dataset.schema.json
@@ -68,6 +70,7 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **specimenGroups** [expects: minds/core/specimengroup/v1.0.0]
 * **versionOf** [expects: minds/core/dataset/v1.0.0]
 
+For more details have a look at the raw [dataset.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/dataset.schema.json).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/embargostatus.schema.json
@@ -75,7 +78,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "minds/core/embargostatus/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
 
-Available JSON LDs that were already registered in the KG can be found [here](https://github.com/HumanBrainProject/openMINDS/wiki/Usage#registered-json-lds-with-type-httpsschemahbpmindsembargostatus).  
+For more details have a look at the raw [embargostatus.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/embargostatus.schema.json).  
+Check out the already registered JSON LDs for [`https://schema.hbp/minds/Embargostatus`](https://github.com/HumanBrainProject/openMINDS/wiki/KG-Metadata-Archive#type-httpsschemahbpmindsembargostatus).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/format.schema.json
@@ -83,6 +87,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "minds/core/format/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
 
+For more details have a look at the raw [format.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/format.schema.json).  
+Check out the already registered JSON LDs for [`https://schema.hbp/minds/Format`](https://github.com/HumanBrainProject/openMINDS/wiki/KG-Metadata-Archive#type-httpsschemahbpmindsformat).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/licensetype.schema.json
@@ -90,6 +96,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "minds/core/licensetype/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]
 
+This schema is DEPRECATED. Please use instead [licenses/core/information.schema.json]().  
+For more details have a look at the raw [licensetype.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/licensetype.schema.json).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/method.schema.json
@@ -97,7 +105,8 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **@id** [required; expects: "minds/core/method/v1.0.0/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: free text]  
 
-This schema is DEPRECATED. Please use: [$id: https\://schema.hbp.eu/minds/experiment/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentmethodschemajson)  
+This schema is DEPRECATED. Please use instead [experiment/method.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#id-httpsschemahbpeumindsexperimentmethodschemajson).  
+For more details have a look at the raw [method.schema.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS/master/v1.0/core/method.schema.json).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v1:-MINDS#overview-of-schemas).
 
 ### $id: https\://schema.hbp.eu/minds/core/modality.schema.json
