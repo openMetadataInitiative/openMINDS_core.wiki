@@ -109,6 +109,11 @@ NOTE: the following documentation is not final but serves final adaptations and 
 ## OPENMINDS/FILEOPTIONS
 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/anatomicalattribution
+* **@type** [required; expects: "https\://schema.hbp/openminds/Anatomicalattribution"]
+* **@id** [required; expects: "openminds/fileoptions/anatomicalattribution/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **type** [required; expects: free text]
+* **namesource** [required; expects: minds/experiment/method/v1.0.0]
 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/fileformat
 
