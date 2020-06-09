@@ -111,9 +111,27 @@ NOTE: the following documentation is not final but serves final adaptations and 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/anatomicalattribution
 * **@type** [required; expects: "https\://schema.hbp/openminds/Anatomicalattribution"]
 * **@id** [required; expects: "openminds/fileoptions/anatomicalattribution/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [required; expects: free text]
-* **type** [required; expects: free text]
-* **namesource** [required; expects: minds/experiment/method/v1.0.0]
+* **location** [expects: free text]
+* **type** [required; expects: openminds/fileoptions/locationtype]
+  * brain
+  * brain part
+  * brain region
+  * cortical layer
+  * fibre bundle
+  * hemisphere
+  * spinal cord
+  * nervous system
+  * central nervous system
+  * peripheral nervous system
+  * muscle
+* **relatedOntologicalTerm** [required; expects: ontology/term]
+* **laterality** [expects: openminds/fileoptions/laterality]
+* **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
+
+MOVE TO SANDS
+* **curatedLocation**
+* **curatedLocationType**
+
 
 ### $id: https\://schema.hbp.eu/openminds/fileoptions/fileformat
 
