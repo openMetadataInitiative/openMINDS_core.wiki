@@ -169,7 +169,7 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **custodian** [required; expects: uniminds/core/person/v1.0.0]
 * **description** [required; expects: free text]
 * **mainContact** [required; expects: uniminds/core/person/v1.0.0]
-* **abstractionLevel** [expects: uniminds/options/apstractionlevel/v1.0.0]
+* **abstractionLevel** [expects: uniminds/options/abstractionlevel/v1.0.0]
 * **brainStructure** [expects: uniminds/options/brainstructure/v1.0.0]
 * **fundingInformation** [expects: uniminds/core/fundinginformation/v1.0.0]
 * **HBPcomponent** [expects: uniminds/core/hbpcomponent/v1.0.0]
