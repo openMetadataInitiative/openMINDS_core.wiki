@@ -43,6 +43,28 @@
 ### `@type: https\://schema.hbp/minds/Modality`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
+| `"anatomy"`                         | `"minds/core/modality/v1.0.0/bd35a89e-2224-4031-905b-9e944feacf7c"`|
+| `"behavioral assay"`                | `"minds/core/modality/v1.0.0/4f3dd68a-671a-4d29-bf61-a7da948ba405"`|
+| `"cell counting"`                   | `"minds/core/modality/v1.0.0/4b0353ab-7874-4841-a71d-c5634b2ab956"`|
+| `"cell culture"`                    | `"minds/core/modality/v1.0.0/92c6e856-a656-4111-bcc0-d8f77eb084c0"`|
+| `"cell morphology"`                 | `"minds/core/modality/v1.0.0/fed09d65-604e-4b48-a588-04a9b280e054"`|
+| `"cell population characterization"`| `"minds/core/modality/v1.0.0/f567e33c-b1ce-474e-849e-f6d44b7490ec"`|
+| `"connectivity"`                    | `"minds/core/modality/v1.0.0/0d837601-0780-4845-95c5-ae4dfbb754f4"`|
+| `"electrophysiology"`               | `"minds/core/modality/v1.0.0/9a29916c-8e65-4d4f-85f5-6020f74d1e1a"`|
+| `"epigenomics"`                     | `"minds/core/modality/v1.0.0/8f2228ae-911a-4fea-ab12-f8d27b94ab71"`|
+| `"expression"`                      | `"minds/core/modality/v1.0.0/1026b493-cb1d-424c-9c91-b48ace74c090"`|
+| `"expression characterization"`     | `"minds/core/modality/v1.0.0/66590c7f-481b-4944-b3be-5f3d036966a2"`|
+| `"genomics"`                        | `"minds/core/modality/v1.0.0/692d8bc4-0ccb-4da1-a1b0-999ce8c73959"`|
+| `"histology"`                       | `"minds/core/modality/v1.0.0/a9279ac4-f527-43c1-b277-9358a0c5c4c5"`|
+| `"microscopy"`                      | `"minds/core/modality/v1.0.0/ebf6a6f7-38d3-4824-bc09-196bb27a9ebf"`|
+| `"models"`                          | `"minds/core/modality/v1.0.0/037b129f-4ef8-46c7-9cd1-f7e81f0cfff1"`|
+| `"morphology"`                      | `"minds/core/modality/v1.0.0/0fdf81ed-8f37-4784-9cad-d9b72e8365a7"`|
+| `"multimodal"`                      | `"minds/core/modality/v1.0.0/7ddec00c-f37d-4ada-8627-582aba1cffb6"`|
+| `"optical"`                         | `"minds/core/modality/v1.0.0/a523e859-ed58-42d7-ac55-6ac5fb83882c"`|
+| `"physiology"`                      | `"minds/core/modality/v1.0.0/c0576c54-9ae9-411f-b3a8-7d074b6d9b0f"`|
+| `"radiology"`                       | `"minds/core/modality/v1.0.0/47f31794-5727-4f76-95b7-f440f4dffc4e"`|
+| `"spatial transcriptomics"`         | `"minds/core/modality/v1.0.0/a64f97ad-86de-4aa9-8b8e-04b1ac77374e"`|
+| `"transcriptomics"`                 | `"minds/core/modality/v1.0.0/a9939d08-0b14-467b-9e45-a24a910aa746"`|
 
 ### `@type: https\://schema.hbp/minds/Preparation`
 | Name                  | @id                                                                      |
