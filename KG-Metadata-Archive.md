@@ -86,6 +86,9 @@
 ### `@type: https\://schema.hbp/minds/Species`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
+| `"Callithrix jacchus"` (marmoset)  | `"minds/core/species/v1.0.0/059bca41-2361-4365-b387-ec3a71fcec69"` |
+| `""`                  | `""` |
+| `""`                  | `""` |
 | `""`                  | `""` |
 | `""`                  | `""` |
 | `""`                  | `""` |
