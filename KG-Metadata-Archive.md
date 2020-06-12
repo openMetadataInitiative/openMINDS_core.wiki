@@ -78,6 +78,10 @@
 ### `@type: https\://schema.hbp/minds/Sex`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
+| `"Female"`            | `"minds/core/sex/v1.0.0/f7c82ad1-b4ba-495a-ba81-145d8dbf82ea"`|
+| `"Hermaphrodite"`     | `"minds/core/sex/v1.0.0/a95459b9-a5b7-4c56-acb6-d8a125b137e7"`|
+| `"Male"`              | `"minds/core/sex/v1.0.0/85ba5561-e9bf-41a8-b0fe-bd17ae0f7b2c"`|
+| `"Unknown"`           | `"minds/core/sex/v1.0.0/48a91db5-3198-4671-b227-0ca6d1516165"`|
 
 ### `@type: https\://schema.hbp/minds/Species`
 | Name                  | @id                                                                      |
