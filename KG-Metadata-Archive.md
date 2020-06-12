@@ -69,6 +69,11 @@
 ### `@type: https\://schema.hbp/minds/Preparation`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
+| `"Ex vivo"`           | `"minds/core/preparation/v1.0.0/8bd7a18d-3d62-4e3d-9c21-605411de05af"`|
+| `"In silico"`         | `"minds/core/preparation/v1.0.0/59ffddd6-9c1d-4999-8bfd-87e24bd0abc6"`|
+| `"In situ"`           | `"minds/core/preparation/v1.0.0/707e6eec-80d7-4dd1-acf3-8e143762154a"`|
+| `"In vitro"`          | `"minds/core/preparation/v1.0.0/13ddb05b-d9a3-4667-b601-faccf572fe06"`|
+| `"In vivo"`           | `"minds/core/preparation/v1.0.0/9ad45f8f-1fd1-49aa-8610-b5df78af5cfd"`|
 
 ### `@type: https\://schema.hbp/minds/Sex`
 | Name                  | @id                                                                      |
