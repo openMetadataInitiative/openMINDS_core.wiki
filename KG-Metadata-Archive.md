@@ -86,15 +86,14 @@
 ### `@type: https\://schema.hbp/minds/Species`
 | Name                  | @id                                                                      |
 | :---                  | :---                                                                     |
-| `"Callithrix jacchus"` (marmoset)  | `"minds/core/species/v1.0.0/059bca41-2361-4365-b387-ec3a71fcec69"` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
-| `""`                  | `""` |
+| `"Callithrix jacchus"`    | `"minds/core/species/v1.0.0/059bca41-2361-4365-b387-ec3a71fcec69"` |
+| `"Homo sapiens"`          | `"minds/core/species/v1.0.0/0ea4e6ba-2681-4f7d-9fa9-49b915caaac9"` |
+| `"Macaca fascicularis"`   | `"minds/core/species/v1.0.0/c541401b-69f4-4809-b6eb-82594fc90551"` |
+| `"Macaca mulatta"`        | `"minds/core/species/v1.0.0/745712aa-fad1-47c4-8ab6-088063f78f64"` |
+| `"Monodelphis domestica"` | `"minds/core/species/v1.0.0/80f0fa52-01b3-4dfe-9c67-542f64bbf512"` |
+| `"Mus musculus"`          | `"minds/core/species/v1.0.0/cfc1656c-67d1-4d2c-a17e-efd7ce0df88c"` |
+| `"Mustela putorius"`      | `"minds/core/species/v1.0.0/95569663-f230-4306-a982-f17c56529d2f"` |
+| `"Rattus norvegicus"`     | `"minds/core/species/v1.0.0/f3490d7f-8f7f-4b40-b238-963dcac84412"` |
 
 ***
 
