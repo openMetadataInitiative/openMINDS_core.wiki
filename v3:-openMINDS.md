@@ -43,13 +43,29 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.ebrains.eu/openminds/products/software
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Software"]
 * **@id** [required; expects: "openminds/products/software/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **description** [required; expects: free text]
 
+Previously known as [softwareproject.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeusoftwarecatalogsoftwaresoftwareprojectschemajson).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/softwareversion
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Softwareversion"]
 * **@id** [required; expects: "openminds/products/softwareversion/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **contributors** [required; expects: [https\://schema.ebrains.eu/openminds/Contributor](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#id-httpsschemaebrainseuopenmindsproductoptionscontributor)]
+* **description** [expects: free text]
+* **applicationCategory** 
+* **citation** [expects: free text]
+* **createdAt** [expects: date (`dd.mm.jjjj`)]
+* **license** [required; expects: [https\://schema.ebrains.eu/openminds/License](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#id-httpsschemaebrainseuopenmindsproductoptionslicense)]
+* **operatingSystem** [required; expects: [https\://schema.ebrains.eu/openminds/Operatingsystem]()]
+* **releaseNotes** [expects: free text]
+* **screenshots** [expects: IRI]
+* **softwareRequirements** [expects: free text]
+* **summary** [expects: free text]
 
+Previously known as [software.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#softwarecatalogsoftware).  
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
