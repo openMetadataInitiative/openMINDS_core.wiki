@@ -10,109 +10,109 @@
 
 ## OPENMINDS/PRODUCTS
 
-### $id: https\://schema.hbp.eu/openminds/products/dataset
+### $id: https\://schema.ebrains.eu/openminds/products/dataset
 
-### $id: https\://schema.hbp.eu/openminds/products/datasetversion
+### $id: https\://schema.ebrains.eu/openminds/products/datasetversion
 
-### $id: https\://schema.hbp.eu/openminds/products/model
+### $id: https\://schema.ebrains.eu/openminds/products/model
 
-### $id: https\://schema.hbp.eu/openminds/products/modelversion
+### $id: https\://schema.ebrains.eu/openminds/products/modelversion
 
-### $id: https\://schema.hbp.eu/openminds/products/project
+### $id: https\://schema.ebrains.eu/openminds/products/project
 
-### $id: https\://schema.hbp.eu/openminds/products/software
+### $id: https\://schema.ebrains.eu/openminds/products/software
 
-### $id: https\://schema.hbp.eu/openminds/products/softwareversion
+### $id: https\://schema.ebrains.eu/openminds/products/softwareversion
 
 ***
 
 ## OPENMINDS/PRODUCTOPTIONS
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/contributor
+### $id: https\://schema.ebrains.eu/openminds/productoptions/contributor
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/contributortype
+### $id: https\://schema.ebrains.eu/openminds/productoptions/contributortype
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/identifier
+### $id: https\://schema.ebrains.eu/openminds/productoptions/identifier
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/identifiertype
+### $id: https\://schema.ebrains.eu/openminds/productoptions/identifiertype
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/license
+### $id: https\://schema.ebrains.eu/openminds/productoptions/license
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/organization
+### $id: https\://schema.ebrains.eu/openminds/productoptions/organization
 
-### $id: https\://schema.hbp.eu/openminds/productoptions/person
+### $id: https\://schema.ebrains.eu/openminds/productoptions/person
 
 ***
 
 ## OPENMINDS/SPECIMEN
 
-### $id: https\://schema.hbp.eu/openminds/specimen/subject
+### $id: https\://schema.ebrains.eu/openminds/specimen/subject
 
-### $id: https\://schema.hbp.eu/openminds/specimen/subjectstate
+### $id: https\://schema.ebrains.eu/openminds/specimen/subjectstate
 
-### $id: https\://schema.hbp.eu/openminds/specimen/tissuesample
+### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesample
 
-### $id: https\://schema.hbp.eu/openminds/specimen/tissuesamplestate
+### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesamplestate
 
 ***
 
 ## OPENMINDS/SPECIMENOPTIONS
 
-### $id: https\://schema.hbp.eu/openminds/specimen/age
+### $id: https\://schema.ebrains.eu/openminds/specimen/age
 
-### $id: https\://schema.hbp.eu/openminds/specimen/agecategory
+### $id: https\://schema.ebrains.eu/openminds/specimen/agecategory
 
-### $id: https\://schema.hbp.eu/openminds/specimen/agerange
+### $id: https\://schema.ebrains.eu/openminds/specimen/agerange
 
-### $id: https\://schema.hbp.eu/openminds/specimen/biologicalsex
+### $id: https\://schema.ebrains.eu/openminds/specimen/biologicalsex
 
-### $id: https\://schema.hbp.eu/openminds/specimen/genotype
+### $id: https\://schema.ebrains.eu/openminds/specimen/genotype
 
-### $id: https\://schema.hbp.eu/openminds/specimen/phenotype
+### $id: https\://schema.ebrains.eu/openminds/specimen/phenotype
 
-### $id: https\://schema.hbp.eu/openminds/specimen/species
+### $id: https\://schema.ebrains.eu/openminds/specimen/species
 
-### $id: https\://schema.hbp.eu/openminds/specimen/strain
+### $id: https\://schema.ebrains.eu/openminds/specimen/strain
 
 ***
 
 ## OPENMINDS/EXPERIMENTS
 
-### $id: https\://schema.hbp.eu/openminds/experiments/performance
+### $id: https\://schema.ebrains.eu/openminds/experiments/performance
 
-### $id: https\://schema.hbp.eu/openminds/experiments/protocol
+### $id: https\://schema.ebrains.eu/openminds/experiments/protocol
 
-### $id: https\://schema.hbp.eu/openminds/experiments/task
+### $id: https\://schema.ebrains.eu/openminds/experiments/task
 
-### $id: https\://schema.hbp.eu/openminds/experiments/technique
+### $id: https\://schema.ebrains.eu/openminds/experiments/technique
 
-### $id: https\://schema.hbp.eu/openminds/experiments/studytarget
+### $id: https\://schema.ebrains.eu/openminds/experiments/studytarget
 
 ***
 
 ## OPENMINDS/EXPERIMENTOPTIONS
 
-### $id: https\://schema.hbp.eu/openminds/experiments/parameters
+### $id: https\://schema.ebrains.eu/openminds/experiments/parameters
 
-### $id: https\://schema.hbp.eu/openminds/experiments/tasksequence
+### $id: https\://schema.ebrains.eu/openminds/experiments/tasksequence
 
-### $id: https\://schema.hbp.eu/openminds/experiments/techniqueapplication
+### $id: https\://schema.ebrains.eu/openminds/experiments/techniqueapplication
 
 ***
 
 ## OPENMINDS/FILES
 
-### $id: https\://schema.hbp.eu/openminds/files/filebundle
+### $id: https\://schema.ebrains.eu/openminds/files/filebundle
 
-### $id: https\://schema.hbp.eu/openminds/files/fileinstance
+### $id: https\://schema.ebrains.eu/openminds/files/fileinstance
 
-### $id: https\://schema.hbp.eu/openminds/files/filerepository
+### $id: https\://schema.ebrains.eu/openminds/files/filerepository
 
 ***
 
 ## OPENMINDS/FILEOPTIONS
 
-### $id: https\://schema.hbp.eu/openminds/fileoptions/anatomicalattribution
+### $id: https\://schema.ebrains.eu/openminds/fileoptions/anatomicalattribution
 * **@type** [required; expects: "https\://schema.hbp/openminds/Anatomicalattribution"]
 * **@id** [required; expects: "openminds/fileoptions/anatomicalattribution/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **source** [required; expects: ontology/term] (relatedOntologyTerm -> e.g., atlas)
@@ -132,9 +132,9 @@
 * **laterality** [expects: openminds/fileoptions/laterality]
 * **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
 
-### $id: https\://schema.hbp.eu/openminds/fileoptions/fileformat
+### $id: https\://schema.ebrains.eu/openminds/fileoptions/fileformat
 
-### $id: https\://schema.hbp.eu/openminds/fileoptions/filerole
+### $id: https\://schema.ebrains.eu/openminds/fileoptions/filerole
 
-### $id: https\://schema.hbp.eu/openminds/fileoptions/formatmapping
+### $id: https\://schema.ebrains.eu/openminds/fileoptions/formatmapping
 
