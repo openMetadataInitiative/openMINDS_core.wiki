@@ -11,18 +11,46 @@
 ## OPENMINDS/PRODUCTS
 
 ### $id: https\://schema.ebrains.eu/openminds/products/dataset
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Dataset"]
+* **@id** [required; expects: "openminds/products/dataset/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/datasetversion
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Datasetversion"]
+* **@id** [required; expects: "openminds/products/datasetversion/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/model
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Model"]
+* **@id** [required; expects: "openminds/products/model/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/modelversion
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Modelversion"]
+* **@id** [required; expects: "openminds/products/modelversion/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/project
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Project"]
+* **@id** [required; expects: "openminds/products/project/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/software
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Software"]
+* **@id** [required; expects: "openminds/products/software/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/products/softwareversion
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Softwareversion"]
+* **@id** [required; expects: "openminds/products/softwareversion/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
@@ -34,10 +62,14 @@
 * **contributor** [required; expects: "openminds/productoptions/(organization|person)/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **contributorType** [required; expects: "openminds/productoptions/contributortype/([A-Za-z0-9_-]+).json"]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/contributortype
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
 * **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: DataCite contributor option]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/identifier
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
@@ -45,15 +77,27 @@
 * **identifier** [required; expects: string]
 * **identifierType** [required; expects: "openminds/productoptions/identifiertype/([A-Za-z0-9_-]+).json"]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/identifiertype
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
 * **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **identifierScheme** [required; expects: DataCite (all) identifier schemes]
 * **schemeURI** [required; expects: DataCite (all) identifier scheme URIs]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/license
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/License"]
+* **@id** [required; expects: "openminds/productoptions/license/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/organization
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Organization"]
+* **@id** [required; expects: "openminds/productoptions/organization/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/person  
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
@@ -63,61 +107,139 @@
 * **familyName** [expects: free text]
 * **ORCID** [expects: "openminds/productoptions/identifier/([A-Za-z0-9_-]+).json" (regex pattern)]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ***
 
 ## OPENMINDS/SPECIMEN
 
 ### $id: https\://schema.ebrains.eu/openminds/specimen/subject
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Subject"]
+* **@id** [required; expects: "openminds/specimen/subject/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/specimen/subjectstate
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Subjectstate"]
+* **@id** [required; expects: "openminds/specimen/subjectstate/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesample
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tissuesample"]
+* **@id** [required; expects: "openminds/specimen/tissuesample/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesamplestate
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tissuesamplestate"]
+* **@id** [required; expects: "openminds/specimen/tissuesamplestate/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
 ## OPENMINDS/SPECIMENOPTIONS
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/age
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/age
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Age"]
+* **@id** [required; expects: "openminds/specimenoptions/age/([A-Za-z0-9_-]+).json" (regex pattern)]
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/agecategory
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/agerange
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/agecategory
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Agecategory"]
+* **@id** [required; expects: "openminds/specimenoptions/agecategory/([A-Za-z0-9_-]+).json" (regex pattern)]
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/biologicalsex
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/genotype
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/agerange
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Agerange"]
+* **@id** [required; expects: "openminds/specimenoptions/agerange/([A-Za-z0-9_-]+).json" (regex pattern)]
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/phenotype
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/species
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/biologicalsex
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Biologicalsex"]
+* **@id** [required; expects: "openminds/specimenoptions/biologicalsex/([A-Za-z0-9_-]+).json" (regex pattern)]
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/strain
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/genotype
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Genotype"]
+* **@id** [required; expects: "openminds/specimenoptions/genotype/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/phenotype
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Phenotype"]
+* **@id** [required; expects: "openminds/specimenoptions/phenotype/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/species
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Species"]
+* **@id** [required; expects: "openminds/specimenoptions/species/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/specimenoptions/strain
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Strain"]
+* **@id** [required; expects: "openminds/specimenoptions/strain/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
 ## OPENMINDS/EXPERIMENTS
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/performance
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Performance"]
+* **@id** [required; expects: "openminds/experiments/performance/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/protocol
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Protocol"]
+* **@id** [required; expects: "openminds/experiments/protocol/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/task
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Task"]
+* **@id** [required; expects: "openminds/experiments/task/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/technique
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Technique"]
+* **@id** [required; expects: "openminds/experiments/technique/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/studytarget
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Studytarget"]
+* **@id** [required; expects: "openminds/experiments/studytarget/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
 ## OPENMINDS/EXPERIMENTOPTIONS
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/experiments/parameters
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/experiments/tasksequence
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/experiments/techniqueapplication
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
@@ -125,9 +247,15 @@
 
 ### $id: https\://schema.ebrains.eu/openminds/files/filebundle
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/files/fileinstance
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/files/filerepository
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ***
 
@@ -153,9 +281,16 @@
 * **laterality** [expects: openminds/fileoptions/laterality]
 * **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/fileformat
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/filerole
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/formatmapping
 
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
