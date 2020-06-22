@@ -40,8 +40,16 @@
 * **name** [required; expects: DataCite contributor option]
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/identifier
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
+* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **identifier** [required; expects: string]
+* **identifierType** [required; expects: "openminds/productoptions/identifiertype/([A-Za-z0-9_-]+).json"]
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/identifiertype
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
+* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **identifierScheme** [required; expects: DataCite (all) identifier schemes]
+* **schemeURI** [required; expects: DataCite (all) identifier scheme URIs]
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/license
 
@@ -53,7 +61,7 @@
 * **givenName** [required; expects: free text]
 * **email** [expects: idn-email] 
 * **familyName** [expects: free text]
-* **ORCID** [expects: "https:\\/\\/orcid\\.org\\/0000-000[0-9]{1}-[0-9]{4}-[0-9]{4}" (regex pattern)]
+* **ORCID** [expects: "openminds/productoptions/identifier/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 ***
 
