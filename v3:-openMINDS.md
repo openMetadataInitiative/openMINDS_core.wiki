@@ -227,17 +227,21 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 
 ## OPENMINDS/EXPERIMENTOPTIONS
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/experiments/parameters
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/experiments/tasksequence
+### $id: https\://schema.ebrains.eu/openminds/experimentoptions/parameters
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Parameters"]
+* **@id** [required; expects: "openminds/experimentoptions/parameters/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/techniqueapplication
+### $id: https\://schema.ebrains.eu/openminds/experimentoptions/tasksequence
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tasksequence"]
+* **@id** [required; expects: "openminds/experimentoptions/tasksequence/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/experimentoptions/techniqueapplication
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Techniqueapplication"]
+* **@id** [required; expects: "openminds/experimentoptions/techniqueapplication/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
@@ -246,14 +250,20 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ## OPENMINDS/FILES
 
 ### $id: https\://schema.ebrains.eu/openminds/files/filebundle
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filebundle"]
+* **@id** [required; expects: "openminds/files/filebundle/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/files/fileinstance
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Fileinstance"]
+* **@id** [required; expects: "openminds/files/fileinstance/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/files/filerepository
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filerepository"]
+* **@id** [required; expects: "openminds/files/Filerepository/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
@@ -284,13 +294,19 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/fileformat
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Fileformat"]
+* **@id** [required; expects: "openminds/fileoptions/fileformat/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/filerole
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filerole"]
+* **@id** [required; expects: "openminds/fileoptions/filerole/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/fileoptions/formatmapping
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Formatmapping"]
+* **@id** [required; expects: "openminds/fileoptions/formatmapping/([A-Za-z0-9_-]+).json" (regex pattern)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
