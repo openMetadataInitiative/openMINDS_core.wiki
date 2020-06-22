@@ -37,7 +37,7 @@
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/contributortype
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
 * **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [required; expects: [
+* **name** [required; expects: DataCite contributor option]
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/identifier
 
