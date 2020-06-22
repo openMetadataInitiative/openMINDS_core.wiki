@@ -29,13 +29,13 @@
 ## OPENMINDS/PRODUCTOPTIONS
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/contributor
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributor"]
 * **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **contributor** [required; expects: "openminds/productoptions/(organization|person)/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **contributorType** [required; expects: "openminds/productoptions/contributortype/([A-Za-z0-9_-]+).json"]
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/contributortype
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
 * **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
 * **name** [required; expects: DataCite contributor option]
 
