@@ -40,7 +40,13 @@
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/organization
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/person
+### $id: https\://schema.ebrains.eu/openminds/productoptions/person  
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
+* **@id** [required; expects: "openminds/productoptions/person/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **givenName** [required; expects: free text]
+* **email* [expects: idn-email] 
+* **familyName** [expects: free text]
+* **ORCID** [expects: "https:\\/\\/orcid\\.org\\/0000-000[0-9]{1}-[0-9]{4}-[0-9]{4}" (regex pattern)]
 
 ***
 
