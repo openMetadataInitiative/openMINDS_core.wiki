@@ -55,7 +55,7 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 * **name** [required; expects: free text]
 * **contributors** [required; expects: [https\://schema.ebrains.eu/openminds/Contributor](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#id-httpsschemaebrainseuopenmindsproductoptionscontributor)]
 * **description** [expects: free text]
-* **applicationCategory** 
+* **applicationCategory** [required; expects: [https\://schema.ebrains.eu/openminds/Applicationcategory]()]
 * **citation** [expects: free text]
 * **createdAt** [expects: date (`dd.mm.jjjj`)]
 * **license** [required; expects: [https\://schema.ebrains.eu/openminds/License](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#id-httpsschemaebrainseuopenmindsproductoptionslicense)]
@@ -71,6 +71,14 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ***
 
 ## OPENMINDS/PRODUCTOPTIONS
+
+### $id: https\://schema.ebrains.eu/openminds/productoptions/applicationcategory
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Applicationcategory"]
+* **@id** [required; expects: "openminds/productoptions/applicationcategory/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **linkExtDefinition** [expects: IRI]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/contributor
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributor"]
@@ -106,6 +114,14 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.ebrains.eu/openminds/productoptions/license
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/License"]
 * **@id** [required; expects: "openminds/productoptions/license/([A-Za-z0-9_-]+).json" (regex pattern)]
+
+Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+
+### $id: https\://schema.ebrains.eu/openminds/productoptions/operatingsystem
+* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Operatingsystem"]
+* **@id** [required; expects: "openminds/productoptions/operatingsystem/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **linkExtDefinition** [expects: IRI]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
