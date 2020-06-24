@@ -19,6 +19,19 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.ebrains.eu/openminds/products/datasetversion
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Datasetversion"]
 * **@id** [required; expects: "openminds/products/datasetversion/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **title** [required; expects: free text]
+* **contributors** [required; expects: openminds/contributor]
+* **description** [required; expects: free text]
+* **license** [required; expects: openminds/license]
+* **ethicsApproval** [required; expects: openminds/ethicsapproval]
+* **availability** [required; expects: openminds/availability]
+* **DOI** [expects: openminds/identifier]
+* **createdAt** [expects: date]
+* **fundedBy** [expects: openminds/funding]
+* **repository** [expects: IRI]
+* **isVersionOf** [expects: openminds/dataset]
+* **isPartOf** [expects: openminds/project]
+* **studyTarget** [expects: openminds/studytarget]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
