@@ -37,6 +37,9 @@ Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wik
 ### $id: https\://schema.ebrains.eu/openminds/products/project
 * **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Project"]
 * **@id** [required; expects: "openminds/products/project/([A-Za-z0-9_-]+).json" (regex pattern)]
+* **name** [required; expects: free text]
+* **description** [required; expects: free text]
+* **products** [required; expects: openminds/(model|software|dataset)]
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
