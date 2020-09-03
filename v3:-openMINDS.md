@@ -10,9 +10,11 @@
 
 ## OPENMINDS/PRODUCTS
 
-### $id: https\://schema.ebrains.eu/openminds/products/dataset
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Dataset"]
-* **@id** [required; expects: "openminds/products/dataset/([A-Za-z0-9_-]+).json" (regex pattern)]
+### $id: https\://schema.ebrains.eu/openminds/products/product
+| property | is | expects | max # |
+| :--- | :--- | :--- | :--- |
+| `@type` | req | `"https://schema.ebrains.eu/openminds/Product"` | 1 |
+| `@id` | req | `"openminds/products/product/([A-Za-z0-9_-]+).json"` | 1 |
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
