@@ -19,7 +19,7 @@
 | `name` | string (free text) | 1 |
 | `summary` | string (free text) | 1 |
 | `conceptIdentifier` | object (`https://schema.ebrains.eu/openminds/GlobalIdentifier`) | 1 |
-| `homepage` | string (IRI) | 0 - N |
+| `homepage` | string (IRI) | 0 - n |
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
