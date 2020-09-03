@@ -13,8 +13,13 @@
 ### $id: https\://schema.ebrains.eu/openminds/products/product
 | property | is | expects | max # |
 | :--- | :--- | :--- | :--- |
-| `@type` | req | `"https://schema.ebrains.eu/openminds/Product"` | 1 |
-| `@id` | req | `"openminds/products/product/([A-Za-z0-9_-]+).json"` | 1 |
+| `@type` | req | string (`"https://schema.ebrains.eu/openminds/Product"`) | 1 |
+| `@id` | req | string (`"openminds/products/product/([A-Za-z0-9_-]+).json"`) | 1 |
+| `alias` | req | string (free text) | 1 |
+| `name` | req | string (free text) | 1 |
+| `summary` | req | string (free text) | 1 |
+| `conceptIdentifier` | req | object (`https://schema.ebrains.eu/openminds/GlobalIdentifier`) | 1 |
+| `homepage` | opt | string (IRI) | 1 |
 
 Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
 
