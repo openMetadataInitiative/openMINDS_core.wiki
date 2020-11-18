@@ -78,7 +78,8 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/Copyright <a name="copyright"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `holder` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
+| `year` | string (pattern: ([0-9]{4}])) | 0 - n |
 
 For more details have a look at the raw [copyright.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/copyright.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
