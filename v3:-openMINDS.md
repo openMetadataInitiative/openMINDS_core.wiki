@@ -127,7 +127,8 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/Hash <a name="hash"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `digest` | string (free text) | 1 - 1 |
+| `algorithm` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [hash.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/hash.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
