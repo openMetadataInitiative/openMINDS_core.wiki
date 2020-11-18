@@ -101,7 +101,12 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/FileInstance <a name="fileInstance"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `contentType` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
+| `hash` | object (type: `"https://openminds.ebrains.eu/core/Hash"`) | 1 - 1 |
+| `isPartOf` | object (type: `"https://openminds.ebrains.eu/core/FileBundle"`) | 1 - 1 |
+| `name` | string (free text) | 1 - 1 |
+| `resourceLocator` | string (format: IRI) | 1 - 1 |
+| `storageSize` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
 
 For more details have a look at the raw [fileInstance.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileInstance.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
@@ -109,7 +114,12 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/FileRepository <a name="fileRepository"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `contentType` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
+| `hash` | object (type: `"https://openminds.ebrains.eu/core/Hash"`) | 1 - 1 |
+| `name` | string (free text) | 1 - 1 |
+| `hostedBy` | object (type: `"https://openminds.ebrains.eu/core/Organization"`) | 1 - 1 |
+| `resourceLocator` | string (format: IRI) | 1 - 1 |
+| `storageSize` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
 
 For more details have a look at the raw [fileRepository.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileRepository.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
