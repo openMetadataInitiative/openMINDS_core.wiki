@@ -71,7 +71,6 @@ Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 | `ianaRef` | string (format: IRI) | 0 - n |
 | `shortName` | string (free text) | 1 - 1 |
 | `synonyms` | string (free text) | 0 - n |
-| `ianaRef` | string (format: IRI) | 0 - n |
 
 For more details have a look at the raw [contentType.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/contentType.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
