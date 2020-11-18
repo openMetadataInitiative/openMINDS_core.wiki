@@ -30,7 +30,8 @@
 ### https\://openminds.ebrains.eu/core/Contribution <a name="contribution"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `contributor` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - 1 |
+| `contributionType` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ContributionType"`) | 1 - n |
 
 For more details have a look at the raw [contribution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/contribution.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
