@@ -1,400 +1,299 @@
 ⚠️ **NOTE:** the following documentation is not final but serves final adaptations and modifications for the new implementation of openMINDS-v3.
 
+# OVERVIEW <a name="overview"></a>	
+| actors | products |
+|:-----------|:-----------|
+| [contribution.schema.tpl.json](#contribution) | [dataset.schema.tpl.json](#dataset) |
+| [organization.schema.tpl.json](#organization)| [datasetVersion.schema.tpl.json](#datasetVersion) |  
+| [person.schema.tpl.json](#person) | [model.schema.tpl.json](#model) | 
+| **data** | [modelVersion.schema.tpl.json](#modelVersion) |
+| [contentType.schema.tpl.json](#contentType) | [project.schema.tpl.json](#project) |
+| [copyright.schema.tpl.json](#copyright) | [researchProduct.schema.tpl.json](#researchProduct) |
+| [fileBundle.schema.tpl.json](#fileBundle) | [software.schema.tpl.json](#software) |
+| [fileInstance.schema.tpl.json](#fileInstance) | [softwareFeature.schema.tpl.json](#softwareFeature) |
+| [fileRepository.schema.tpl.json](#fileRepository) | [softwareVersion.schema.tpl.json](#softwareVersion) |
+| [hash.schema.tpl.json](#hash) | **research** |
+| [license.schema.tpl.json](#license) | [parameterSetting.schema.tpl.json](#parameterSetting) |
+| **miscellaneous** | [protocol.schema.tpl.json](#protocol) |
+| [digitalIdentifier.schema.tpl.json](#digitalIdentifier) | [protocolExecution.schema.tpl.json](#protocolExecution) |
+| [digitalIdentifierSchema.schema.tpl.json](#digitalIdentifierSchema) | [studyTarget.schema.tpl.json](#studyTarget) |
+| [funding.schema.tpl.json](#funding) | [subject.schema.tpl.json](#subject) |
+| [quantitativeValue.schema.tpl.json](#quantitativeValue) | [subjectState.schema.tpl.json](#subjectState) |
+| [quantitativeValueRange.schema.tpl.json](#quantitativeValueRange) | [tissueSample.schema.tpl.json](#tissueSample) |
+| | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
+
 
 ***
 
+## ACTORS <a name="actors"></a>	
 
-## OVERVIEW OF SCHEMAS
-
-***
-
-## OPENMINDS/PRODUCTS
-
-### $id: https\://schema.ebrains.eu/openminds/products/product
-| property | expects | # |
+### https\://openminds.ebrains.eu/core/Contribution <a name="contribution"></a>
+| property | expects | count |
 | :--- | :--- | :--- |
-| `@type` | string (`"https://schema.ebrains.eu/openminds/Product"`) | 1 |
-| `@id` | string (`"openminds/products/product/([A-Za-z0-9_-]+).json"`) | 1 |
-| `alias` | string (free text) | 1 |
-| `name` | string (free text) | 1 |
-| `summary` | string (free text) | 1 |
-| `conceptIdentifier` | object (`https://schema.ebrains.eu/openminds/GlobalIdentifier`) | 1 |
-| `homepage` | string (IRI) | 0 - n |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [contribution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/contribution.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 
-### $id: https\://schema.ebrains.eu/openminds/products/datasetversion
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Datasetversion"]
-* **@id** [required; expects: "openminds/products/datasetversion/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **title** [required; expects: free text]
-* **contributors** [required; expects: openminds/contributor]
-* **description** [required; expects: free text]
-* **versionId** [required; expects: free text]
-* **license** [required; expects: openminds/license]
-* **ethicsApproval** [required; expects: openminds/ethicsapproval]
-* **availability** [required; expects: openminds/availability]
-* **DOI** [expects: openminds/identifier]
-* **createdAt** [expects: date]
-* **fundedBy** [expects: openminds/funding]
-* **repository** [expects: IRI]
-* **isVersionOf** [expects: openminds/dataset]
-* **isPartOf** [expects: openminds/project]
-* **studyTarget** [expects: openminds/studytarget]
+### https\://openminds.ebrains.eu/core/Organization <a name="organization"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [organization.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/organization.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 
-### $id: https\://schema.ebrains.eu/openminds/products/model
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Model"]
-* **@id** [required; expects: "openminds/products/model/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Person <a name="person"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/products/modelversion
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Modelversion"]
-* **@id** [required; expects: "openminds/products/modelversion/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **title** [required; expects: free text]
-* **description** [required; expects: free text]
-* **versionId** [required; expects: free text]
-* **contributors** [required; expects: openminds/contributor]
-* **abstractionLevel** [required; expects: openminds/abstractionlevel]
-* **fundedBy** [expects: openminds/funding]
-* **license** [required; expects: openminds/license]
-* **modelFormat** [required; expects: openminds/modelformat]
-* **modelScope** [required; expects: openminds/modelscope]
-* **isVersionOf** [required; expects: openminds/model]
-* **isPartOF** [expects: openminds/project]
-* **outputDataset** [expects: openminds/datasetversion]
-* **inputDataset** [expects: openminds/datasetversion]
-* **studyTarget** [expects: openminds/studytarget]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/products/project
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Project"]
-* **@id** [required; expects: "openminds/products/project/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **description** [required; expects: free text]
-* **name** [required; expects: free text]
-* **products** [required; expects: openminds/(model|software|dataset)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/products/software
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Software"]
-* **@id** [required; expects: "openminds/products/software/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Previously known as [softwareproject.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#id-httpsschemahbpeusoftwarecatalogsoftwaresoftwareprojectschemajson).  
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/products/softwareversion
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Softwareversion"]
-* **@id** [required; expects: "openminds/products/softwareversion/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [expects: free text]
-* **description** [expects: free text]
-* **citation** [expects: free text]
-* **createdAt** [expects: date (`mm/dd/yyyy`)]
-* **applicationCategory** [expects: openminds/applicationcategory]
-* **license** [expects: openminds/license]
-* **operatingSystem** [expects: openminds/operatingsystem]
-* **releaseNotes** [expects: free text]
-* **screenshots** [expects: IRI] ???
-* **softwareRequirements** [expects: free text]
-* **summary** [expects: free text]
-* **authors** [expects: openminds/contributor]
-* **copyrightHolder** [expects: openminds/organization]
-* **copytightYear** [expects: free text]
-* **homepage** [expects: IRI]
-* **documentation** [expects: IRI]
-* **help** [expects: IRI]
-* **sourceCode** [expects: IRI]
-* **programmingLanguage** [expects: openminds/programminglanguage]
-* **funder** [expects: openminds/organization]
-* **components** [expects: openminds/(software|softwareproject)]
-* **isAccessibleForFree** [expects: boolean]
-* **image** [expects: IRI]
-* **keywords** [expects: openminds/keywords] ???
-* **version** [expects: free text]
-* **device** [expects: openminds/device]
-* **softwareFeature** [expects: openminds/softwarefeature]
-* **inputFormat** [expects: openminds/format
-* **outputFormat** [expects: openminds/format]
-* **language** [expects: openminds/language]
-* **softwareProject** [expects: openminds/softwareproject]
-* **reviewed** [expects: boolean]
-
-Previously known as [software.schema.json](https://github.com/HumanBrainProject/openMINDS/wiki/v2:-uniMINDS#softwarecatalogsoftware).  
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [person.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/person.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 
 ***
 
-## OPENMINDS/PRODUCTOPTIONS
+## DATA <a name="data"></a>	
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/applicationcategory
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Applicationcategory"]
-* **@id** [required; expects: "openminds/productoptions/applicationcategory/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [required; expects: free text]
-* **linkExtDefinition** [expects: IRI]
+### https\://openminds.ebrains.eu/core/ContentType <a name="contentType"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [contentType.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/contentType.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/contributor
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributor"]
-* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **contributor** [required; expects: "openminds/productoptions/(organization|person)/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **contributorType** [required; expects: "openminds/productoptions/contributortype/([A-Za-z0-9_-]+).json"]
+### https\://openminds.ebrains.eu/core/Copyright <a name="copyright"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [copyright.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/copyright.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/contributortype
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
-* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [required; expects: DataCite contributor option]
+### https\://openminds.ebrains.eu/core/FileBundle <a name="fileBundle"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [fileBundle.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileBundle.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/identifier
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
-* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **identifier** [required; expects: string]
-* **identifierType** [required; expects: "openminds/productoptions/identifiertype/([A-Za-z0-9_-]+).json"]
+### https\://openminds.ebrains.eu/core/FileInstance <a name="fileInstance"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [fileInstance.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileInstance.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/identifiertype
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Contributortype"]
-* **@id** [required; expects: "openminds/productoptions/contributor/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **identifierScheme** [required; expects: DataCite (all) identifier schemes]
-* **schemeURI** [required; expects: DataCite (all) identifier scheme URIs]
+### https\://openminds.ebrains.eu/core/FileRepository <a name="fileRepository"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [fileRepository.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileRepository.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/license
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/License"]
-* **@id** [required; expects: "openminds/productoptions/license/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Hash <a name="hash"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [hash.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/hash.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
-### $id: https\://schema.ebrains.eu/openminds/productoptions/operatingsystem
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Operatingsystem"]
-* **@id** [required; expects: "openminds/productoptions/operatingsystem/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **name** [required; expects: free text]
-* **linkExtDefinition** [expects: IRI]
+### https\://openminds.ebrains.eu/core/license <a name="license"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/productoptions/organization
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Organization"]
-* **@id** [required; expects: "openminds/productoptions/organization/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/productoptions/person  
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Person"]
-* **@id** [required; expects: "openminds/productoptions/person/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **givenName** [required; expects: free text]
-* **email** [expects: idn-email] 
-* **familyName** [expects: free text]
-* **ORCID** [expects: "openminds/productoptions/identifier/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [license.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/license.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [DATA](#data).
 
 ***
 
-## OPENMINDS/SPECIMEN
+## MISCELLANEOUS <a name="miscellaneous"></a>	
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/subject
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Subject"]
-* **@id** [required; expects: "openminds/specimen/subject/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/DigitalIdentifier <a name="digitalIdentifier"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [digitalIdentifier.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/digitalIdentifier.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/subjectstate
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Subjectstate"]
-* **@id** [required; expects: "openminds/specimen/subjectstate/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/DigitalIdentifierSchema <a name="digitalIdentifierSchema"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [digitalIdentifierSchema.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/digitalIdentifierSchema.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesample
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tissuesample"]
-* **@id** [required; expects: "openminds/specimen/tissuesample/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Funding <a name="funding"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [funding.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/funding.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 
-### $id: https\://schema.ebrains.eu/openminds/specimen/tissuesamplestate
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tissuesamplestate"]
-* **@id** [required; expects: "openminds/specimen/tissuesamplestate/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/QuantitativeValue <a name="quantitativeValue"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [quantitativeValue.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/quantitativeValue.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 
-***
+### https\://openminds.ebrains.eu/core/QuantitativeValueRange <a name="quantitativeValueRange"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-## OPENMINDS/SPECIMENOPTIONS
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/age
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Age"]
-* **@id** [required; expects: "openminds/specimenoptions/age/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/agecategory
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Agecategory"]
-* **@id** [required; expects: "openminds/specimenoptions/agecategory/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/agerange
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Agerange"]
-* **@id** [required; expects: "openminds/specimenoptions/agerange/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/biologicalsex
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Biologicalsex"]
-* **@id** [required; expects: "openminds/specimenoptions/biologicalsex/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/genotype
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Genotype"]
-* **@id** [required; expects: "openminds/specimenoptions/genotype/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/phenotype
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Phenotype"]
-* **@id** [required; expects: "openminds/specimenoptions/phenotype/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/species
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Species"]
-* **@id** [required; expects: "openminds/specimenoptions/species/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/specimenoptions/strain
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Strain"]
-* **@id** [required; expects: "openminds/specimenoptions/strain/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [quantitativeValueRange.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/quantitativeValueRange.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 
 ***
 
-## OPENMINDS/EXPERIMENTS
+## PRODUCTS <a name="products"></a>	
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/performance
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Performance"]
-* **@id** [required; expects: "openminds/experiments/performance/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Dataset <a name="dataset"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [dataset.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/dataset.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/protocol
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Protocol"]
-* **@id** [required; expects: "openminds/experiments/protocol/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/DatasetVersion <a name="datasetVersion"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [datasetVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/datasetVersion.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/task
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Task"]
-* **@id** [required; expects: "openminds/experiments/task/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Model <a name="model"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [model.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/model.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/technique
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Technique"]
-* **@id** [required; expects: "openminds/experiments/technique/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/ModelVersion <a name="modelVersion"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [modelVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/modelVersion.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experiments/studytarget
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Studytarget"]
-* **@id** [required; expects: "openminds/experiments/studytarget/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Project <a name="project"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [project.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/project.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-***
+### https\://openminds.ebrains.eu/core/researchProduct <a name="researchProduct"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-## OPENMINDS/EXPERIMENTOPTIONS
+For more details have a look at the raw [researchProduct.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/researchProduct.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experimentoptions/parameters
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Parameters"]
-* **@id** [required; expects: "openminds/experimentoptions/parameters/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Software <a name="software"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [software.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/software.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experimentoptions/tasksequence
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Tasksequence"]
-* **@id** [required; expects: "openminds/experimentoptions/tasksequence/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/SoftwareFeature <a name="softwareFeature"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [softwareFeature.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareFeature.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### $id: https\://schema.ebrains.eu/openminds/experimentoptions/techniqueapplication
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Techniqueapplication"]
-* **@id** [required; expects: "openminds/experimentoptions/techniqueapplication/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/SoftwareVersion <a name="softwareVersion"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-***
-
-## OPENMINDS/FILES
-
-### $id: https\://schema.ebrains.eu/openminds/files/filebundle
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filebundle"]
-* **@id** [required; expects: "openminds/files/filebundle/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/files/fileinstance
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Fileinstance"]
-* **@id** [required; expects: "openminds/files/fileinstance/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
-
-### $id: https\://schema.ebrains.eu/openminds/files/filerepository
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filerepository"]
-* **@id** [required; expects: "openminds/files/Filerepository/([A-Za-z0-9_-]+).json" (regex pattern)]
-
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [softwareVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareVersion.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
 ***
 
-## OPENMINDS/FILEOPTIONS
+## RESEARCH <a name="research"></a>	
 
-### $id: https\://schema.ebrains.eu/openminds/fileoptions/anatomicalattribution
-* **@type** [required; expects: "https\://schema.hbp/openminds/Anatomicalattribution"]
-* **@id** [required; expects: "openminds/fileoptions/anatomicalattribution/([A-Za-z0-9_-]+).json" (regex pattern)]
-* **source** [required; expects: ontology/term] (relatedOntologyTerm -> e.g., atlas)
-* **location** [expects: free text | ontology/term]
-* **type** [required; expects: ontology/term]
-  * brain
-  * brain part
-  * brain region
-  * cortical layer
-  * fibre bundle
-  * hemisphere
-  * spinal cord
-  * nervous system
-  * central nervous system
-  * peripheral nervous system
-  * muscle
-* **laterality** [expects: openminds/fileoptions/laterality]
-* **anatomicalDefinition** [expects: sands/fileoptions/anatomicaldefinition]
+### https\://openminds.ebrains.eu/core/ParameterSetting <a name="parameterSetting"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [parameterSetting.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/parameterSetting.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
-### $id: https\://schema.ebrains.eu/openminds/fileoptions/fileformat
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Fileformat"]
-* **@id** [required; expects: "openminds/fileoptions/fileformat/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/Protocol <a name="protocol"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [protocol.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocol.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
-### $id: https\://schema.ebrains.eu/openminds/fileoptions/filerole
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Filerole"]
-* **@id** [required; expects: "openminds/fileoptions/filerole/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/ProtocolExecution <a name="protocolExecution"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [protocolExecution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocolExecution.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
-### $id: https\://schema.ebrains.eu/openminds/fileoptions/formatmapping
-* **@type** [required; expects: "https\://schema.ebrains.eu/openminds/Formatmapping"]
-* **@id** [required; expects: "openminds/fileoptions/formatmapping/([A-Za-z0-9_-]+).json" (regex pattern)]
+### https\://openminds.ebrains.eu/core/StudyTarget <a name="studyTarget"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
 
-Back to [OVERVIEW OF SCHEMAS](https://github.com/HumanBrainProject/openMINDS/wiki/v3:-openMINDS#overview-of-schemas).
+For more details have a look at the raw [studyTarget.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/studyTarget.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/Subject <a name="subject"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [subject.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subject.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SubjectState <a name="subjectState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [subjectState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectState.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/TissueSample <a name="tissueSample"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [tissueSample.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSample.schema.tpl.json). 
+
+### https\://openminds.ebrains.eu/core/TissueSampleState <a name="tissueSampleState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `property` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [tissueSampleState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleState.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
