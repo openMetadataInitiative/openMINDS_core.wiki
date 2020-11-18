@@ -87,7 +87,13 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/FileBundle <a name="fileBundle"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `contentType` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
+| `groupedBy` | object (type: `"https://openminds.ebrains.eu/controlledTerms/FileBundleGrouping"`) | 0 - 1 |
+| `hash` | object (type: `"https://openminds.ebrains.eu/core/Hash"`) | 1 - 1 |
+| `isPartOf` | object (type: `"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
+| `name` | string (free text) | 1 - 1 |
+| `resourceLocator` | string (format: IRI) | 1 - 1 |
+| `storageSize` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
 
 For more details have a look at the raw [fileBundle.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/fileBundle.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
