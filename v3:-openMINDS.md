@@ -50,7 +50,10 @@ Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 ### https\://openminds.ebrains.eu/core/Person <a name="person"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `email` | string (format: email) | 1 - 1 |
+| `familyName` | string (free text) | 0 - 1 |
+| `givenName` | string (free text) | 1 - 1 |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
 
 For more details have a look at the raw [person.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/person.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
