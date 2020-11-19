@@ -136,7 +136,10 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/license <a name="license"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `disclaimer` | string (format: IRI) | 0 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `legalCode` | string (format: IRI) | 1 - 1 |
+| `shortName` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [license.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/data/license.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [DATA](#data).
