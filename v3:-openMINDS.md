@@ -40,8 +40,9 @@ Back to [OVERVIEW](#overview) or top of [ACTORS](#actors).
 | property | expects | count |
 | :--- | :--- | :--- |
 | `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
-| `homepage` | string (pattern: URI) | 0 - 1 |
-| `name` | string (free text) | 0 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `homepage` | string (pattern: IRI) | 0 - 1 |
+| `shortName` | string (free text) | 0 - 1 |
 | `parentOrganization` | object (type: `"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
 
 For more details have a look at the raw [organization.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/actors/organization.schema.tpl.json).  
