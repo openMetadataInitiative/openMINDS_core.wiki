@@ -162,8 +162,8 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 | property | expects | count |
 | :--- | :--- | :--- |
 | `type` | string (free text) | 1 - 1 |
-| `IRI` | string (format: IRI) | 1 - 1 |
-| `identifierPattern` | string (format: IRI) | 1 - 1 |
+| `IRI` | string (format: IRI) | 0 - 1 |
+| `identifierPattern` | string (format: IRI) | 0 - 1 |
 
 For more details have a look at the raw [digitalIdentifierSchema.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/digitalIdentifierSchema.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
@@ -171,7 +171,10 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/Funding <a name="funding"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `acknowledgement` | string (free text) | 0 - 1 |
+| `awardNumber` | string (free text) | 0 - 1 |
+| `awardTitle` | string (free text) | 0 - 1 |
+| `funder` | object (type: `"https://openminds.ebrains.eu/core/Organization"`)) | 1 - 1 |
 
 For more details have a look at the raw [funding.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/funding.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
@@ -179,7 +182,9 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/QuantitativeValue <a name="quantitativeValue"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `value` | number | 1 - 1 |
+| `uncertainty` | number | 0 - 2 |
+| `unit` | object (type: `"https://openminds.ebrains.eu/controlledTerms/UnitOfMeasurement"`)) | 0 - 1 |
 
 For more details have a look at the raw [quantitativeValue.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/quantitativeValue.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
