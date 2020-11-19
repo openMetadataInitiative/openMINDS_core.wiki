@@ -1,4 +1,4 @@
-⚠️ **NOTE:** the following documentation is not final but serves final adaptations and modifications for the new implementation of openMINDS-v3.
+⚠️ **NOTE:** the following documentation is not yet complete.
 
 # OVERVIEW <a name="overview"></a>	
 | actors | products |
@@ -192,7 +192,8 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/QuantitativeValueRange <a name="quantitativeValueRange"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `maxValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
+| `minValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
 
 For more details have a look at the raw [quantitativeValueRange.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/quantitativeValueRange.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
