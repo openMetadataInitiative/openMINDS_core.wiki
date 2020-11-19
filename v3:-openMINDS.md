@@ -161,7 +161,9 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/DigitalIdentifierSchema <a name="digitalIdentifierSchema"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `type` | string (free text) | 1 - 1 |
+| `IRI` | string (format: IRI) | 1 - 1 |
+| `identifierPattern` | string (format: IRI) | 1 - 1 |
 
 For more details have a look at the raw [digitalIdentifierSchema.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/digitalIdentifierSchema.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
