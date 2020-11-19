@@ -151,7 +151,9 @@ Back to [OVERVIEW](#overview) or top of [DATA](#data).
 ### https\://openminds.ebrains.eu/core/DigitalIdentifier <a name="digitalIdentifier"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `identifier` | string (free text) | 1 - 1 |
+| `howToCite` | string (free text) | 0 - 1 |
+| `identifierSchema` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifierSchema"`)) | 1 - 1 |
 
 For more details have a look at the raw [digitalIdentifier.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/digitalIdentifier.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
