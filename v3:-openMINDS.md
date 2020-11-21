@@ -299,7 +299,11 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/researchProduct <a name="researchProduct"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `shortName` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [researchProduct.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/researchProduct.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
