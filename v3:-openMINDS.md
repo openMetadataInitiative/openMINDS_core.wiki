@@ -245,7 +245,7 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/Model <a name="model"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/ModelVersion"`)  | 1 - n |
 
 For more details have a look at the raw [model.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/model.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
@@ -277,7 +277,7 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/Software <a name="software"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/SoftwareVersion"`)  | 1 - n |
 
 For more details have a look at the raw [software.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/software.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
