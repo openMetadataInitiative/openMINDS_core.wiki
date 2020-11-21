@@ -192,8 +192,8 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/QuantitativeValueRange <a name="quantitativeValueRange"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `maxValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
-| `minValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`)) | 1 - 1 |
+| `maxValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`) | 1 - 1 |
+| `minValue` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`) | 1 - 1 |
 
 For more details have a look at the raw [quantitativeValueRange.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/miscellaneous/quantitativeValueRange.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
@@ -205,7 +205,7 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 ### https\://openminds.ebrains.eu/core/Dataset <a name="dataset"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`)  | 1 - n |
 
 For more details have a look at the raw [dataset.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/dataset.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
@@ -213,7 +213,31 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/DatasetVersion <a name="datasetVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
+| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
+| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
+| `description` | string (free text) | 1 - 1 |
+| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
+| `ethicsAssessment` | object (type: `"https://openminds.ebrains.eu/controlledTerms/EthicsAssessment"`) | 1 - 1 |
+| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
+| `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
+| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
+| `modality` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Modality"`) | 1 - n |
+| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
+| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
+| `releaseDate` | string (format: date) | 1 - 1 |
+| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
+| `shortName` | string (free text) | 1 - 1 |
+| `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
+| `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/DatasetType"`) | 1 - n |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+| `versionInnovations` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [datasetVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/datasetVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
