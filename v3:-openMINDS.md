@@ -253,7 +253,32 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/ModelVersion <a name="modelVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `abstractionLevel` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel"`) | 1 - 1 |
+| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
+| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `description` | string (free text) | 1 - 1 |
+| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
+| `format` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 1 - 1 |
+| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
+| `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `inputDataset` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
+| `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
+| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
+| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
+| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
+| `releaseDate` | string (format: date) | 1 - 1 |
+| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
+| `scope` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ModelScope"`) | 1 - n |
+| `shortName` | string (free text) | 1 - 1 |
+| `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+| `versionInnovations` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [modelVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/modelVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
@@ -261,7 +286,12 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/Project <a name="project"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `hasResearchProducts` | object (type: `"https://openminds.ebrains.eu/core/Dataset"`\|`"https://openminds.ebrains.eu/core/Model"`\|`"https://openminds.ebrains.eu/core/Software"`\|`"https://openminds.ebrains.eu/core/DatasetVersion"`\|`"https://openminds.ebrains.eu/core/ModelVersion"`\|`"https://openminds.ebrains.eu/core/SoftwareVersion"`) | 2 - n |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `projectLeader` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `shortName` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [project.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/project.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
