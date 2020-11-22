@@ -330,7 +330,37 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/SoftwareVersion <a name="softwareVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
+| `applicationCategory` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ApplicationCategory"`) | 1 - 1 |
+| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `copyright` | object (type: `"https://openminds.ebrains.eu/core/Copyright"`) | 1 - 1 |
+| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `description` | string (free text) | 1 - 1 |
+| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
+| `device` | object (type: `"https://openminds.ebrains.eu/core/OperatingDevice"`) | 1 - 1 |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
+| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
+| `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `inputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
+| `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
+| `language` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Language"`) | 1 - n |
+| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
+| `operatingSystem` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OperatingSystem"`) | 1 - n |
+| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
+| `outputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
+| `programmingLanguage` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProgrammingLanguage"`) | 1 - n |
+| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
+| `releaseDate` | string (format: date) | 1 - 1 |
+| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
+| `shortName` | string (free text) | 1 - 1 |
+| `softwareFeature` | object (type: `"https://openminds.ebrains.eu/core/SoftwareFeature"`) | 1 - n |
+| `softwareRequirement` | string (free text) | 1 - 1 |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+| `versionInnovations` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [softwareVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
