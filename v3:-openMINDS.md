@@ -319,7 +319,10 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/SoftwareFeature <a name="softwareFeature"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `category` | object (type: `"https://openminds.ebrains.eu/controlledTerms/SoftwareFeatureCategory"`) | 1 - 1 |
+| `definitionReference` | string (format: IRI) | 1 - 1 |
+| `description` | string (free text) | 0 - 1 |
+| `name` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [softwareFeature.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareFeature.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
