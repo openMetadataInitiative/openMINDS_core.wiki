@@ -372,7 +372,11 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/ParameterSetting <a name="parameterSetting"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `name` | string (free text) | 1 - 1 |
+| `relevantFor` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Technique"`\|`"https://openminds.ebrains.eu/controlledTerms/BehavioralTask"`) | 1 - 1 |
+| `value` | string (free text) or number | 1 - 1 |
+| `unit` | object (type: `"https://openminds.ebrains.eu/controlledTerms/UnitOfMeasurement"`)) | 0 - 1 |
 
 For more details have a look at the raw [parameterSetting.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/parameterSetting.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
