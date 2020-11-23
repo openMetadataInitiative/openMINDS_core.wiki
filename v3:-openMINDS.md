@@ -1,4 +1,4 @@
-⚠️ **NOTE:** the following documentation is not yet complete.
+⚠️ **NOTE:** the following documentation is complete, but some parts might still change.
 
 # OVERVIEW <a name="overview"></a>	
 | actors | products |
