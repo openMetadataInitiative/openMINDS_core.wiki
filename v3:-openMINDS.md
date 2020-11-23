@@ -361,7 +361,11 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/Protocol <a name="protocol"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `behavioralTasks` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BehavioralTask"`) | 0 - n |
+| `name` | string (free text) | 1 - 1 |
+| `techniques` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Techniques"`) | 1 - n |
+| `studyTargets` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
 
 For more details have a look at the raw [protocol.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocol.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
