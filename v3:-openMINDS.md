@@ -207,38 +207,22 @@ Back to [OVERVIEW](#overview) or top of [MISCELLANEOUS](#miscellaneous).
 | :--- | :--- | :--- |
 | `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`)  | 1 - n |
 
+This schema extends the abstract schema [researchProduct](#researchProduct).
 For more details have a look at the raw [dataset.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/dataset.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
 ### https\://openminds.ebrains.eu/core/DatasetVersion <a name="datasetVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
-| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
-| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
-| `description` | string (free text) | 1 - 1 |
-| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
-| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
 | `ethicsAssessment` | object (type: `"https://openminds.ebrains.eu/controlledTerms/EthicsAssessment"`) | 1 - 1 |
-| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
-| `fullName` | string (free text) | 1 - 1 |
-| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
 | `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
 | `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
-| `homepage` | string (format: IRI) | 0 - 1 |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
-| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
 | `modality` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Modality"`) | 1 - n |
-| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
-| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
-| `releaseDate` | string (format: date) | 1 - 1 |
-| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
-| `shortName` | string (free text) | 1 - 1 |
 | `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
 | `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/DatasetType"`) | 1 - n |
-| `versionIdentifier` | string (free text) | 1 - 1 |
-| `versionInnovations` | string (free text) | 1 - 1 |
 
+This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `authors` and `custodians`.
 For more details have a look at the raw [datasetVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/datasetVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
@@ -247,6 +231,7 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | :--- | :--- | :--- |
 | `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/ModelVersion"`)  | 1 - n |
 
+This schema extends the abstract schema [researchProduct](#researchProduct).
 For more details have a look at the raw [model.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/model.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
@@ -254,32 +239,15 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | property | expects | count |
 | :--- | :--- | :--- |
 | `abstractionLevel` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ModelAbstractionLevel"`) | 1 - 1 |
-| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
-| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
-| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
-| `description` | string (free text) | 1 - 1 |
-| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
-| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
 | `format` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 1 - 1 |
-| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
-| `fullName` | string (free text) | 1 - 1 |
-| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
 | `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
 | `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
-| `homepage` | string (format: IRI) | 0 - 1 |
 | `inputDataset` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
-| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
-| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
-| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
-| `releaseDate` | string (format: date) | 1 - 1 |
-| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
 | `scope` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ModelScope"`) | 1 - n |
-| `shortName` | string (free text) | 1 - 1 |
 | `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
-| `versionIdentifier` | string (free text) | 1 - 1 |
-| `versionInnovations` | string (free text) | 1 - 1 |
 
+This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `developers`.
 For more details have a look at the raw [modelVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/modelVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
@@ -308,11 +276,37 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 For more details have a look at the raw [researchProduct.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/researchProduct.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
+### https\://openminds.ebrains.eu/core/researchProductVersion <a name="researchProductVersion"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
+| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `description` | string (free text) | 1 - 1 |
+| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
+| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
+| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
+| `fullName` | string (free text) | 1 - 1 |
+| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
+| `homepage` | string (format: IRI) | 0 - 1 |
+| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
+| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
+| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
+| `releaseDate` | string (format: date) | 1 - 1 |
+| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
+| `shortName` | string (free text) | 1 - 1 |
+| `versionIdentifier` | string (free text) | 1 - 1 |
+| `versionInnovations` | string (free text) | 1 - 1 |
+
+For more details have a look at the raw [researchProductVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/researchProductVersion.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
+
 ### https\://openminds.ebrains.eu/core/Software <a name="software"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
 | `hasVersions` | object (type: `"https://openminds.ebrains.eu/core/SoftwareVersion"`)  | 1 - n |
 
+This schema extends the abstract schema [researchProduct](#researchProduct).
 For more details have a look at the raw [software.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/software.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
@@ -330,38 +324,21 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 ### https\://openminds.ebrains.eu/core/SoftwareVersion <a name="softwareVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `accessibility` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProductAccessibility"`) | 1 - 1 |
 | `applicationCategory` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ApplicationCategory"`) | 1 - 1 |
-| `authors` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
 | `copyright` | object (type: `"https://openminds.ebrains.eu/core/Copyright"`) | 1 - 1 |
-| `custodians` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 0 - n |
-| `description` | string (free text) | 1 - 1 |
-| `developers` | object (type: `"https://openminds.ebrains.eu/core/Person"`\|`"https://openminds.ebrains.eu/core/Organization"`) | 1 - n |
 | `device` | object (type: `"https://openminds.ebrains.eu/core/OperatingDevice"`) | 1 - 1 |
-| `digitalIdentifier` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 1 - 1 |
-| `fullDocumentation` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"` | 1 - 1 |
-| `fullName` | string (free text) | 1 - 1 |
-| `funding` | object (type: `"https://openminds.ebrains.eu/core/Funding"`) | 1 - n |
 | `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
 | `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
-| `homepage` | string (format: IRI) | 0 - 1 |
 | `inputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
 | `language` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Language"`) | 1 - n |
-| `license` | object (type: `"https://openminds.ebrains.eu/core/License"`) | 1 - 1 |
 | `operatingSystem` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OperatingSystem"`) | 1 - n |
-| `otherContributions` | object (type: `"https://openminds.ebrains.eu/core/Contributions"`) | 0 - n |
 | `outputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
 | `programmingLanguage` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProgrammingLanguage"`) | 1 - n |
-| `relatedPublications` | object (type: `"https://openminds.ebrains.eu/core/DigitalIdentifier"`) | 0 - n |
-| `releaseDate` | string (format: date) | 1 - 1 |
-| `repository` | object (type: `"https://openminds.ebrains.eu/core/FileRepository"`) | 1 - 1 |
-| `shortName` | string (free text) | 1 - 1 |
 | `softwareFeature` | object (type: `"https://openminds.ebrains.eu/core/SoftwareFeature"`) | 1 - n |
 | `softwareRequirement` | string (free text) | 1 - 1 |
-| `versionIdentifier` | string (free text) | 1 - 1 |
-| `versionInnovations` | string (free text) | 1 - 1 |
 
+This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `developers`.
 For more details have a look at the raw [softwareVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareVersion.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
