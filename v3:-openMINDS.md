@@ -373,7 +373,11 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/ProtocolExecution <a name="protocolExecution"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `input` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
+| `output` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
+| `parameterSettings` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 0 - n |
+| `protocol` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 1 - 1 |
+| `semanticallyAnchoredTo` | object (type: `"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
 
 For more details have a look at the raw [protocolExecution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocolExecution.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
