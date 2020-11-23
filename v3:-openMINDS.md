@@ -385,7 +385,9 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/StudyTarget <a name="studyTarget"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `description` | string (free text) | 1 - 1 |
+| `name` | string (free text) | 1 - 1 |
+| `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/StudyTargetType"`) | 1 - 1 |
 
 For more details have a look at the raw [studyTarget.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/studyTarget.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -393,7 +395,14 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/Subject <a name="subject"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `biologicalSex` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`) | 1 - 1 |
+| `identifier` | string (free text) | 1 - 1 |
+| `genotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Genotype"`) | 0 - 1 |
+| `phenotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Phenotype"`) | 0 - 1 |
+| `quantity` | number (integer) | 1 - 1 |
+| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - 1 |
+| `strain` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Strain"`) | 0 - 1 |
+| `studiedStates` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`) | 1 - n |
 
 For more details have a look at the raw [subject.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subject.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -401,7 +410,10 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/SubjectState <a name="subjectState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `age` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
+| `ageCategory` | object (type: `"https://openminds.ebrains.eu/controlledTerms/AgeCategory"`) | 1 - 1 |
+| `pathology` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Pathology"`) | 1 - 1 |
+| `functionalImpairments` | string (free text) | 1 - 1 |
 
 For more details have a look at the raw [subjectState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -409,14 +421,21 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/TissueSample <a name="tissueSample"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `organOfOrigin` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OrganOfOrigin"`) | 1 - 1 |
+| `quantity` | number (integer) | 1 - 1 |
+| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - 1 |
+| `studiedStates` | object (type: `"https://openminds.ebrains.eu/core/TissueSampleState"`) | 1 - n |
+| `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/TissueSampleType"`) | 1 - 1 |
 
 For more details have a look at the raw [tissueSample.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSample.schema.tpl.json). 
 
 ### https\://openminds.ebrains.eu/core/TissueSampleState <a name="tissueSampleState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `property` | string (free text) | 1 - 1 |
+| `age` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
+| `condition` | string (free text) | 1 - 1 |
+| `pathology` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Pathology"`) | 1 - 1 |
+| `tissueWeight` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
 
 For more details have a look at the raw [tissueSampleState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
