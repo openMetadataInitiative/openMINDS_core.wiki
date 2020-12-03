@@ -8,16 +8,15 @@
 | [person.schema.tpl.json](#person) | [funding.schema.tpl.json](#funding) | [protocolExecution.schema.tpl.json](#protocolExecution) |
 | **data** | [quantitativeValue.schema.tpl.json](#quantitativeValue) | [specimen.schema.tpl.json](#specimen) |
 | [contentType.schema.tpl.json](#contentType) | [quantitativeValueRange.schema.tpl.json](#quantitativeValueRange) | [specimenSet.schema.tpl.json](#specimenSet) |
-| [copyright.schema.tpl.json](#copyright) | **products** | [specimenSetState.schema.tpl.json](#specimenSetState) |
-| [fileBundle.schema.tpl.json](#fileBundle) | [dataset.schema.tpl.json](#dataset) | [specimenState.schema.tpl.json](#specimenState) |
-| [fileInstance.schema.tpl.json](#fileInstance) | [datasetVersion.schema.tpl.json](#datasetVersion) | [subject.schema.tpl.json](#subject) |
-| [fileRepository.schema.tpl.json](#fileRepository) | [model.schema.tpl.json](#model) | [subjectGroup.schema.tpl.json](#subjectGroup) |
-| [hash.schema.tpl.json](#hash) | [modelVersion.schema.tpl.json](#modelVersion) | [subjectGroupState.schema.tpl.json](#subjectGroupState) |
-| [license.schema.tpl.json](#license) | [project.schema.tpl.json](#project) | [subjectState.schema.tpl.json](#subjectState) |
-| | [researchProduct.schema.tpl.json](#researchProduct) | [tissueSample.schema.tpl.json](#tissueSample) |
-| | [software.schema.tpl.json](#software) | [tissueSampleCollection.schema.tpl.json](#tissueSampleCollection) |
-| | [softwareVersion.schema.tpl.json](#softwareVersion) | [tissueSampleCollectionState.schema.tpl.json](#tissueSampleCollectionState) |
-| | | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
+| [copyright.schema.tpl.json](#copyright) | **products** | [specimenState.schema.tpl.json](#specimenState) |
+| [fileBundle.schema.tpl.json](#fileBundle) | [dataset.schema.tpl.json](#dataset) | [subject.schema.tpl.json](#subject) |
+| [fileInstance.schema.tpl.json](#fileInstance) | [datasetVersion.schema.tpl.json](#datasetVersion) | [subjectGroup.schema.tpl.json](#subjectGroup) |
+| [fileRepository.schema.tpl.json](#fileRepository) | [model.schema.tpl.json](#model) | [subjectGroupState.schema.tpl.json](#subjectGroupState) |
+| [hash.schema.tpl.json](#hash) | [modelVersion.schema.tpl.json](#modelVersion) | [subjectState.schema.tpl.json](#subjectState) |
+| [license.schema.tpl.json](#license) | [project.schema.tpl.json](#project) | [tissueSample.schema.tpl.json](#tissueSample) |
+| | [researchProduct.schema.tpl.json](#researchProduct) | [tissueSampleCollection.schema.tpl.json](#tissueSampleCollection) |
+| | [software.schema.tpl.json](#software) | [tissueSampleCollectionState.schema.tpl.json](#tissueSampleCollectionState) |
+| | [softwareVersion.schema.tpl.json](#softwareVersion) | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
 
 ***
 
@@ -370,6 +369,12 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/Specimen <a name="specimen"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `biologicalSex` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`) | 1 - 1 |
+| `internalIdentifier` | string (free text) | 1 - 1 |
+| `genotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Genotype"`) | 0 - 1 |
+| `phenotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Phenotype"`) | 0 - 1 |
+| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - 1 |
+| `strain` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Strain"`) | 0 - 1 |
 
 For more details have a look at the raw [specimen.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimen.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -377,20 +382,23 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/SpecimenSet <a name="specimenSet"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `biologicalSex` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`) | 1 - n |
+| `internalIdentifier` | string (free text) | 1 - 1 |
+| `genotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Genotype"`) | 0 - n |
+| `phenotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Phenotype"`) | 0 - n |
+| `quantity` | number (integer) | 1 - 1 |
+| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - n |
+| `strain` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Strain"`) | 0 - n |
 
 For more details have a look at the raw [specimenSet.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenSet.schema.tpl.json).  
-Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
-
-### https\://openminds.ebrains.eu/core/SpecimenSetState <a name="specimenSetState"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-
-For more details have a look at the raw [specimenSetState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenSetState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/SpecimenState <a name="specimenState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `age` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
+| `pathology` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Pathology"`) | 1 - n |
+| `weight` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
 
 For more details have a look at the raw [specimenState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -398,59 +406,62 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/Subject <a name="subject"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `biologicalSex` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`) | 1 - 1 |
-| `identifier` | string (free text) | 1 - 1 |
-| `genotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Genotype"`) | 0 - 1 |
-| `phenotype` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Phenotype"`) | 0 - 1 |
-| `quantity` | number (integer) | 1 - 1 |
-| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - 1 |
-| `strain` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Strain"`) | 0 - 1 |
-| `studiedStates` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`) | 1 - n |
+| `studiedState` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`) | 1 - n |
 
+This schema extends the abstract schema [specimen](#specimen).
 For more details have a look at the raw [subject.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subject.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/SubjectGroup <a name="subjectGroup"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `studiedState` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`) | 1 - n |
 
+This schema extends the abstract schema [specimenSet](#specimenSet).
 For more details have a look at the raw [subjectGroup.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectGroup.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/SubjectGroupState <a name="subjectGroupState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `ageCategory` | object (type: `"https://openminds.ebrains.eu/controlledTerms/AgeCategory"`) | 1 - n |
+| `handedness` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Laterality"`) | 0 - n |
 
+This schema extends the abstract schema [specimenState](#specimenState).
 For more details have a look at the raw [subjectGroupState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectGroupState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/SubjectState <a name="subjectState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `age` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
 | `ageCategory` | object (type: `"https://openminds.ebrains.eu/controlledTerms/AgeCategory"`) | 1 - 1 |
-| `pathology` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Pathology"`) | 1 - 1 |
-| `functionalImpairments` | string (free text) | 1 - 1 |
+| `handedness` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Laterality"`) | 0 - 1 |
 
+This schema extends the abstract schema [specimenState](#specimenState). 
 For more details have a look at the raw [subjectState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/TissueSample <a name="tissueSample"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `organOfOrigin` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OrganOfOrigin"`) | 1 - 1 |
-| `quantity` | number (integer) | 1 - 1 |
-| `species` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Species"`) | 1 - 1 |
-| `studiedStates` | object (type: `"https://openminds.ebrains.eu/core/TissueSampleState"`) | 1 - n |
+| `laterality` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Laterality"`) | 0 - n |
+| `origin` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OrganOfOrigin"`) | 1 - 1 |
+| `studiedState` | object (type: `"https://openminds.ebrains.eu/core/TissueSampleState"`) | 1 - n |
 | `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/TissueSampleType"`) | 1 - 1 |
 
+This schema extends the abstract schema [specimen](#specimen). 
 For more details have a look at the raw [tissueSample.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSample.schema.tpl.json). 
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/TissueSampleCollection <a name="tissueSampleCollection"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
+| `laterality` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Laterality"`) | 0 - n |
+| `origin` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OrganOfOrigin"`) | 1 - n |
+| `studiedState` | object (type: `"https://openminds.ebrains.eu/core/TissueSampleState"`) | 1 - n |
+| `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/TissueSampleType"`) | 1 - n |
 
+This schema extends the abstract schema [specimenSet](#specimenSet). 
 For more details have a look at the raw [tissueSampleCollection.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleCollection.schema.tpl.json). 
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
@@ -458,16 +469,14 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 | property | expects | count |
 | :--- | :--- | :--- |
 
+This schema extends the abstract schema [specimenState](#specimenState). 
 For more details have a look at the raw [tissueSampleCollectionState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleCollectionState.schema.tpl.json). 
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/TissueSampleState <a name="tissueSampleState"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `age` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
-| `condition` | string (free text) | 1 - 1 |
-| `pathology` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Pathology"`) | 1 - 1 |
-| `tissueWeight` | object (type: `"https://openminds.ebrains.eu/core/QuantitativeValue"`\|`"https://openminds.ebrains.eu/core/QuantitativeValueRange"`) | 0 - 1 |
 
+This schema extends the abstract schema [specimenState](#specimenState). 
 For more details have a look at the raw [tissueSampleState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
