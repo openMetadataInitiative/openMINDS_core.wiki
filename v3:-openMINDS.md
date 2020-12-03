@@ -215,7 +215,6 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
 | `modality` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Modality"`) | 1 - n |
-| `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
 | `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/DatasetType"`) | 1 - n |
 
 This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `authors` and `custodians`.
@@ -241,7 +240,7 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | `inputDataset` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
 | `scope` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ModelScope"`) | 1 - n |
-| `studyTarget` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
+| `studyTarget` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`\|`"https://openminds.ebrains.eu/controlledTerms/Disease"`\|`"https://openminds.ebrains.eu/controlledTerms/Genotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Phenotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Species"`\|`"https://openminds.ebrains.eu/controlledTerms/TermSuggestion"`\|`"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 1 - n |
 
 This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `developers`.
 For more details have a look at the raw [modelVersion.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/modelVersion.schema.tpl.json).  
@@ -306,17 +305,6 @@ This schema extends the abstract schema [researchProduct](#researchProduct).
 For more details have a look at the raw [software.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/software.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 
-### https\://openminds.ebrains.eu/core/SoftwareFeature <a name="softwareFeature"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `category` | object (type: `"https://openminds.ebrains.eu/controlledTerms/SoftwareFeatureCategory"`) | 1 - 1 |
-| `definitionReference` | string (format: IRI) | 1 - 1 |
-| `description` | string (free text) | 0 - 1 |
-| `name` | string (free text) | 1 - 1 |
-
-For more details have a look at the raw [softwareFeature.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/products/softwareFeature.schema.tpl.json).  
-Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
-
 ### https\://openminds.ebrains.eu/core/SoftwareVersion <a name="softwareVersion"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
@@ -324,6 +312,7 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | `copyright` | object (type: `"https://openminds.ebrains.eu/core/Copyright"`) | 1 - 1 |
 | `device` | object (type: `"https://openminds.ebrains.eu/core/OperatingDevice"`) | 1 - 1 |
 | `hasAlternativeVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
+| `hasFeature` | object (type: `"https://openminds.ebrains.eu/controlledTerms/SoftwareFeature"`) | 1 - n |
 | `hasSupplementVersions` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - n |
 | `inputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
 | `isNewVersionOf` | object (type: `"https://openminds.ebrains.eu/core/DatasetVersion"`) | 0 - 1 |
@@ -331,7 +320,6 @@ Back to [OVERVIEW](#overview) or top of [PRODUCTS](#products).
 | `operatingSystem` | object (type: `"https://openminds.ebrains.eu/controlledTerms/OperatingSystem"`) | 1 - n |
 | `outputFormat` | object (type: `"https://openminds.ebrains.eu/core/ContentType"`) | 0 - 1 |
 | `programmingLanguage` | object (type: `"https://openminds.ebrains.eu/controlledTerms/ProgrammingLanguage"`) | 1 - n |
-| `softwareFeature` | object (type: `"https://openminds.ebrains.eu/core/SoftwareFeature"`) | 1 - n |
 | `softwareRequirement` | string (free text) | 1 - 1 |
 
 This schema extends the abstract schema [researchProductVersion](#researchProductVersion) with required `developers`.
@@ -361,7 +349,7 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 | `behavioralTasks` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BehavioralTask"`) | 0 - n |
 | `name` | string (free text) | 1 - 1 |
 | `techniques` | object (type: `"https://openminds.ebrains.eu/controlledTerms/Techniques"`) | 1 - n |
-| `studyTargets` | object (type: `"https://openminds.ebrains.eu/core/StudyTarget"`) | 1 - n |
+| `studyTarget` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`\|`"https://openminds.ebrains.eu/controlledTerms/Disease"`\|`"https://openminds.ebrains.eu/controlledTerms/Genotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Phenotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Species"`\|`"https://openminds.ebrains.eu/controlledTerms/TermSuggestion"`\|`"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 1 - n |
 
 For more details have a look at the raw [protocol.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocol.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
@@ -374,18 +362,9 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 | `parameterSettings` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 0 - n |
 | `protocol` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 1 - 1 |
 | `semanticallyAnchoredTo` | object (type: `"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
+| `studyTarget` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`\|`"https://openminds.ebrains.eu/controlledTerms/Disease"`\|`"https://openminds.ebrains.eu/controlledTerms/Genotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Phenotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Species"`\|`"https://openminds.ebrains.eu/controlledTerms/TermSuggestion"`\|`"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 0 - n |
 
 For more details have a look at the raw [protocolExecution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocolExecution.schema.tpl.json).  
-Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
-
-### https\://openminds.ebrains.eu/core/StudyTarget <a name="studyTarget"></a>
-| property | expects | count |
-| :--- | :--- | :--- |
-| `description` | string (free text) | 1 - 1 |
-| `name` | string (free text) | 1 - 1 |
-| `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/StudyTargetType"`) | 1 - 1 |
-
-For more details have a look at the raw [studyTarget.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/studyTarget.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/Subject <a name="subject"></a>
