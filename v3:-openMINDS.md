@@ -357,14 +357,42 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 ### https\://openminds.ebrains.eu/core/ProtocolExecution <a name="protocolExecution"></a>
 | property | expects | count |
 | :--- | :--- | :--- |
-| `input` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
-| `output` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
+| `input` | object (type: `"https://openminds.ebrains.eu/core/SubjectGroupState"`\|`"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleCollectionState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
+| `output` | object (type: `"https://openminds.ebrains.eu/core/SubjectGroupState"`\|`"https://openminds.ebrains.eu/core/SubjectState"`\|`"https://openminds.ebrains.eu/core/TissueSampleCollectionState"`\|`"https://openminds.ebrains.eu/core/TissueSampleState"`\|`"https://openminds.ebrains.eu/core/FileBundle"`\|`"https://openminds.ebrains.eu/core/FileInstance"`) | 1 - n |
 | `parameterSettings` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 0 - n |
 | `protocol` | object (type: `"https://openminds.ebrains.eu/core/Protocol"`) | 1 - 1 |
 | `semanticallyAnchoredTo` | object (type: `"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 1 - 1 |
 | `studyTarget` | object (type: `"https://openminds.ebrains.eu/controlledTerms/BiologicalSex"`\|`"https://openminds.ebrains.eu/controlledTerms/Disease"`\|`"https://openminds.ebrains.eu/controlledTerms/Genotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Phenotype"`\|`"https://openminds.ebrains.eu/controlledTerms/Species"`\|`"https://openminds.ebrains.eu/controlledTerms/TermSuggestion"`\|`"https://openminds.ebrains.eu/sands/AnatomicalEntity"`) | 0 - n |
 
 For more details have a look at the raw [protocolExecution.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/protocolExecution.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/Specimen <a name="specimen"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [specimen.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimen.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SpecimenSet <a name="specimenSet"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [specimenSet.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenSet.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SpecimenSetState <a name="specimenSetState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [specimenSetState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenSetState.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SpecimenState <a name="specimenState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [specimenState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/specimenState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/Subject <a name="subject"></a>
@@ -380,6 +408,20 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 | `studiedStates` | object (type: `"https://openminds.ebrains.eu/core/SubjectState"`) | 1 - n |
 
 For more details have a look at the raw [subject.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subject.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SubjectGroup <a name="subjectGroup"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [subjectGroup.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectGroup.schema.tpl.json).  
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/SubjectGroupState <a name="subjectGroupState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [subjectGroupState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/subjectGroupState.schema.tpl.json).  
 Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/SubjectState <a name="subjectState"></a>
@@ -403,6 +445,21 @@ Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 | `type` | object (type: `"https://openminds.ebrains.eu/controlledTerms/TissueSampleType"`) | 1 - 1 |
 
 For more details have a look at the raw [tissueSample.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSample.schema.tpl.json). 
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/TissueSampleCollection <a name="tissueSampleCollection"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [tissueSampleCollection.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleCollection.schema.tpl.json). 
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
+
+### https\://openminds.ebrains.eu/core/TissueSampleCollectionState <a name="tissueSampleCollectionState"></a>
+| property | expects | count |
+| :--- | :--- | :--- |
+
+For more details have a look at the raw [tissueSampleCollectionState.schema.tpl.json](https://raw.githubusercontent.com/HumanBrainProject/openMINDS_core/master/v3.0/research/tissueSampleCollectionState.schema.tpl.json). 
+Back to [OVERVIEW](#overview) or top of [RESEARCH](#research).
 
 ### https\://openminds.ebrains.eu/core/TissueSampleState <a name="tissueSampleState"></a>
 | property | expects | count |
