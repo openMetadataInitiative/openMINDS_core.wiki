@@ -10,16 +10,18 @@
 | [contentType.schema.tpl.json](#contentType) | [project.schema.tpl.json](#project) |
 | [copyright.schema.tpl.json](#copyright) | [researchProduct.schema.tpl.json](#researchProduct) |
 | [fileBundle.schema.tpl.json](#fileBundle) | [software.schema.tpl.json](#software) |
-| [fileInstance.schema.tpl.json](#fileInstance) | [softwareFeature.schema.tpl.json](#softwareFeature) |
-| [fileRepository.schema.tpl.json](#fileRepository) | [softwareVersion.schema.tpl.json](#softwareVersion) |
-| [hash.schema.tpl.json](#hash) | **research** |
-| [license.schema.tpl.json](#license) | [parameterSetting.schema.tpl.json](#parameterSetting) |
-| **miscellaneous** | [protocol.schema.tpl.json](#protocol) |
-| [digitalIdentifier.schema.tpl.json](#digitalIdentifier) | [protocolExecution.schema.tpl.json](#protocolExecution) |
-| [digitalIdentifierSchema.schema.tpl.json](#digitalIdentifierSchema) | [studyTarget.schema.tpl.json](#studyTarget) |
-| [funding.schema.tpl.json](#funding) | [subject.schema.tpl.json](#subject) |
+| [fileInstance.schema.tpl.json](#fileInstance) | [softwareVersion.schema.tpl.json](#softwareVersion) |
+| [fileRepository.schema.tpl.json](#fileRepository) | **research** |
+| [hash.schema.tpl.json](#hash) | [parameterSetting.schema.tpl.json](#parameterSetting) |
+| [license.schema.tpl.json](#license) | [protocol.schema.tpl.json](#protocol) |
+| **miscellaneous** | [protocolExecution.schema.tpl.json](#protocolExecution) |
+| [digitalIdentifier.schema.tpl.json](#digitalIdentifier) | [subject.schema.tpl.json](#subject) |
+| [digitalIdentifierSchema.schema.tpl.json](#digitalIdentifierSchema) | [subjectGroup.schema.tpl.json](#subjectGroup) |
+| [funding.schema.tpl.json](#funding) | [subjectGroupState.schema.tpl.json](#subjectGroupState) |
 | [quantitativeValue.schema.tpl.json](#quantitativeValue) | [subjectState.schema.tpl.json](#subjectState) |
 | [quantitativeValueRange.schema.tpl.json](#quantitativeValueRange) | [tissueSample.schema.tpl.json](#tissueSample) |
+| | [tissueSampleCollection.schema.tpl.json](#tissueSampleCollection) |
+| | [tissueSampleCollectionState.schema.tpl.json](#tissueSampleCollectionState) |
 | | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
 
 
