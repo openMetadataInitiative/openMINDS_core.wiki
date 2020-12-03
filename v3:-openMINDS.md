@@ -1,29 +1,23 @@
 ⚠️ **NOTE:** the following documentation is complete, but some parts might still change.
 
 # OVERVIEW <a name="overview"></a>	
-| actors | products |
-|:-----------|:-----------|
-| [contribution.schema.tpl.json](#contribution) | [dataset.schema.tpl.json](#dataset) |
-| [organization.schema.tpl.json](#organization)| [datasetVersion.schema.tpl.json](#datasetVersion) |  
-| [person.schema.tpl.json](#person) | [model.schema.tpl.json](#model) | 
-| **data** | [modelVersion.schema.tpl.json](#modelVersion) |
-| [contentType.schema.tpl.json](#contentType) | [project.schema.tpl.json](#project) |
-| [copyright.schema.tpl.json](#copyright) | [researchProduct.schema.tpl.json](#researchProduct) |
-| [fileBundle.schema.tpl.json](#fileBundle) | [software.schema.tpl.json](#software) |
-| [fileInstance.schema.tpl.json](#fileInstance) | [softwareVersion.schema.tpl.json](#softwareVersion) |
-| [fileRepository.schema.tpl.json](#fileRepository) | **research** |
-| [hash.schema.tpl.json](#hash) | [parameterSetting.schema.tpl.json](#parameterSetting) |
-| [license.schema.tpl.json](#license) | [protocol.schema.tpl.json](#protocol) |
-| **miscellaneous** | [protocolExecution.schema.tpl.json](#protocolExecution) |
-| [digitalIdentifier.schema.tpl.json](#digitalIdentifier) | [subject.schema.tpl.json](#subject) |
-| [digitalIdentifierSchema.schema.tpl.json](#digitalIdentifierSchema) | [subjectGroup.schema.tpl.json](#subjectGroup) |
-| [funding.schema.tpl.json](#funding) | [subjectGroupState.schema.tpl.json](#subjectGroupState) |
-| [quantitativeValue.schema.tpl.json](#quantitativeValue) | [subjectState.schema.tpl.json](#subjectState) |
-| [quantitativeValueRange.schema.tpl.json](#quantitativeValueRange) | [tissueSample.schema.tpl.json](#tissueSample) |
-| | [tissueSampleCollection.schema.tpl.json](#tissueSampleCollection) |
-| | [tissueSampleCollectionState.schema.tpl.json](#tissueSampleCollectionState) |
-| | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
-
+| actors | miscellaneous | research |
+|:-----------|:-----------|:-----------|
+| [contribution.schema.tpl.json](#contribution) | [digitalIdentifier.schema.tpl.json](#digitalIdentifier) | [parameterSetting.schema.tpl.json](#parameterSetting) |
+| [organization.schema.tpl.json](#organization) | [digitalIdentifierSchema.schema.tpl.json](#digitalIdentifierSchema) | [protocol.schema.tpl.json](#protocol) |
+| [person.schema.tpl.json](#person) | [funding.schema.tpl.json](#funding) | [protocolExecution.schema.tpl.json](#protocolExecution) |
+| **data** | [quantitativeValue.schema.tpl.json](#quantitativeValue) | [specimen.schema.tpl.json](#specimen) |
+| [contentType.schema.tpl.json](#contentType) | [quantitativeValueRange.schema.tpl.json](#quantitativeValueRange) | [specimenSet.schema.tpl.json](#specimenSet) |
+| [copyright.schema.tpl.json](#copyright) | **products** | [specimenSetState.schema.tpl.json](#specimenSetState) |
+| [fileBundle.schema.tpl.json](#fileBundle) | [dataset.schema.tpl.json](#dataset) | [specimenState.schema.tpl.json](#specimenState) |
+| [fileInstance.schema.tpl.json](#fileInstance) | [datasetVersion.schema.tpl.json](#datasetVersion) | [subject.schema.tpl.json](#subject) |
+| [fileRepository.schema.tpl.json](#fileRepository) | [model.schema.tpl.json](#model) | [subjectGroup.schema.tpl.json](#subjectGroup) |
+| [hash.schema.tpl.json](#hash) | [modelVersion.schema.tpl.json](#modelVersion) | [subjectGroupState.schema.tpl.json](#subjectGroupState) |
+| [license.schema.tpl.json](#license) | [project.schema.tpl.json](#project) | [subjectState.schema.tpl.json](#subjectState) |
+| | [researchProduct.schema.tpl.json](#researchProduct) | [tissueSample.schema.tpl.json](#tissueSample) |
+| | [software.schema.tpl.json](#software) | [tissueSampleCollection.schema.tpl.json](#tissueSampleCollection) |
+| | [softwareVersion.schema.tpl.json](#softwareVersion) | [tissueSampleCollectionState.schema.tpl.json](#tissueSampleCollectionState) |
+| | | [tissueSampleState.schema.tpl.json](#tissueSampleState) |
 
 ***
 
